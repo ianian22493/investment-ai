@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T08:32:47.091090+08:00",
+  "generated_at": "2026-12-02T15:39:33.137721+08:00",
   "market_snapshot": {
     "taiex": {
-      "close": 41119.55,
-      "prev_close": 39308.08,
-      "change": 1811.47,
-      "change_pct": 4.61
+      "close": 41252.01,
+      "prev_close": 41540.04,
+      "change": -288.03,
+      "change_pct": -0.69
     },
     "sp500": {
       "close": 7404.2,
@@ -24,16 +24,16 @@
     "twd_per_jpy": 0.2002
   },
   "portfolio_value": {
-    "tw_stocks_twd": 3217826,
+    "tw_stocks_twd": 3209482,
     "tw_stocks_live": [
       {
         "code": "00675L",
         "name": "富邦臺灣加權正2",
         "shares": 200,
-        "value": 47600,
+        "value": 46350,
         "cost": 51167,
-        "pnl": -3567,
-        "pnl_pct": -6.97,
+        "pnl": -4817,
+        "pnl_pct": -9.41,
         "type": "leveraged_ETF",
         "strategy": "trade",
         "sector": "2X槓桿ETF-加權"
@@ -42,10 +42,10 @@
         "code": "00685L",
         "name": "群益臺灣加權正2",
         "shares": 1000,
-        "value": 9150,
+        "value": 8910,
         "cost": 9363,
-        "pnl": -213,
-        "pnl_pct": -2.27,
+        "pnl": -453,
+        "pnl_pct": -4.84,
         "type": "leveraged_ETF",
         "strategy": "trade",
         "sector": "2X槓桿ETF-加權(拆分後)"
@@ -54,10 +54,10 @@
         "code": "00692",
         "name": "富邦公司治理",
         "shares": 6988,
-        "value": 578606,
+        "value": 575112,
         "cost": 253775,
-        "pnl": 324831,
-        "pnl_pct": 128.0,
+        "pnl": 321337,
+        "pnl_pct": 126.62,
         "type": "ETF",
         "strategy": "long",
         "sector": "ETF-broad"
@@ -66,10 +66,10 @@
         "code": "00915",
         "name": "凱基優選高股息30",
         "shares": 2000,
-        "value": 59500,
+        "value": 58980,
         "cost": 15150,
-        "pnl": 44350,
-        "pnl_pct": 292.74,
+        "pnl": 43830,
+        "pnl_pct": 289.31,
         "type": "ETF",
         "strategy": "long",
         "sector": "ETF-dividend"
@@ -78,10 +78,10 @@
         "code": "1104",
         "name": "環泥",
         "shares": 13000,
-        "value": 328250,
+        "value": 327600,
         "cost": 314181,
-        "pnl": 14069,
-        "pnl_pct": 4.48,
+        "pnl": 13419,
+        "pnl_pct": 4.27,
         "type": "stock",
         "strategy": "long",
         "sector": "水泥"
@@ -103,10 +103,10 @@
         "code": "2330",
         "name": "台積電",
         "shares": 40,
-        "value": 91200,
+        "value": 92400,
         "cost": 71460,
-        "pnl": 19740,
-        "pnl_pct": 27.62,
+        "pnl": 20940,
+        "pnl_pct": 29.3,
         "type": "stock",
         "strategy": "long",
         "sector": "半導體-代工"
@@ -128,10 +128,10 @@
         "code": "3293",
         "name": "鈊象",
         "shares": 990,
-        "value": 809820,
+        "value": 808830,
         "cost": 628042,
-        "pnl": 181778,
-        "pnl_pct": 28.94,
+        "pnl": 180788,
+        "pnl_pct": 28.79,
         "type": "stock",
         "strategy": "long",
         "sector": "遊戲軟體"
@@ -140,10 +140,10 @@
         "code": "3703",
         "name": "欣陸",
         "shares": 12000,
-        "value": 252600,
+        "value": 250200,
         "cost": 290686,
-        "pnl": -38086,
-        "pnl_pct": -13.1,
+        "pnl": -40486,
+        "pnl_pct": -13.93,
         "type": "stock",
         "strategy": "long",
         "sector": "營建-工程"
@@ -215,10 +215,10 @@
       }
     ],
     "tw_summary_live": {
-      "total_value": 3217826,
+      "total_value": 3209482,
       "total_cost": 2856674,
-      "total_pnl": 361152,
-      "total_pnl_pct": 12.64,
+      "total_pnl": 352808,
+      "total_pnl_pct": 12.35,
       "broker": "國泰證券"
     },
     "us_stocks_twd": 454514,
@@ -435,13 +435,13 @@
     "funds_twd": 170085,
     "real_estate_twd": 22000000,
     "loan_twd": 15400000,
-    "net_assets_twd": 10442425,
-    "total_gross_twd": 25842425,
+    "net_assets_twd": 10434081,
+    "total_gross_twd": 25834081,
     "allocation_pct": {
-      "tw_stocks": 12.5,
+      "tw_stocks": 12.4,
       "us_stocks": 1.8,
       "funds": 0.7,
-      "real_estate": 85.1
+      "real_estate": 85.2
     }
   },
   "regime": {
@@ -452,12 +452,12 @@
     "confidence": 0.6,
     "regime_factors": {
       "vix": 19.26,
-      "taiex_chg_pct": 4.61,
+      "taiex_chg_pct": -0.69,
       "nasdaq_chg_pct": 1.31,
       "sp500_chg_pct": 0.81,
       "ai_keyword_hits": 3
     },
-    "regime_summary": "市場體制：區間盤｜VIX=19.3｜台股+4.61%｜NASDAQ+1.31%｜AI話題度=3｜短線：✗｜波段：✓"
+    "regime_summary": "市場體制：區間盤｜VIX=19.3｜台股-0.69%｜NASDAQ+1.31%｜AI話題度=3｜短線：✗｜波段：✓"
   },
   "capital_flow": {
     "budget": {
@@ -466,14 +466,12 @@
       "cash": 0.1
     },
     "flow_direction": "trading_selective",
-    "override_flags": [
-      "STRUCTURAL_NOTE: 房產占比高（長期結構，不影響短線預算）"
-    ],
-    "override_count": 1,
+    "override_flags": [],
+    "override_count": 0,
     "wealth_risk_triggered": false,
     "regime_risk_triggered": false,
     "cash_crunch_active": false,
-    "summary": "資金預算 → 交易:35% / 配置:55% / 現金:10% | 流向:trading_selective | 觸發規則:1條",
+    "summary": "資金預算 → 交易:35% / 配置:55% / 現金:10% | 流向:trading_selective",
     "trading_risk_budget": "normal",
     "portfolio_risk_budget": "normal",
     "trading_confidence_weight": 1.0,
@@ -484,7 +482,7 @@
     "triggered": false,
     "reasons": [],
     "vix": 19.26,
-    "taiex_chg_pct": 4.61,
+    "taiex_chg_pct": -0.69,
     "rules": {
       "vix_above": 25,
       "twii_daily_drop_pct_below": -2.5
@@ -498,157 +496,109 @@
   },
   "agents": {
     "market_overview": {
-      "verdict": "小心進攻",
-      "confidence": 0.7,
-      "summary": "台股今日強勢噴發逾4%，美股亦同步上揚，顯示市場整體情緒偏向樂觀，具備短線進攻動能。然而，市場體制引擎仍提示為區間盤且短線有風險訊號，加上指數已在高位，需謹慎應對潛在的過熱修正。",
+      "verdict": "觀望",
+      "confidence": 0.65,
+      "summary": "美股納斯達克與標普指數表現強勢，但台股逆勢回檔0.69%，顯示台美股脫鉤與內部震盪加劇。VIX維持在19.26的警戒邊緣，搭配區間盤整格局與短線技術指標偏弱，市場系統性風險尚未解除，宜維持防守心態不追高。",
       "key_insights": [
-        "台股加權指數單日暴漲4.61%，創下顯著漲幅，反映市場強勁的買盤動能。",
-        "S&P 500與NASDAQ亦同步走高，顯示全球風險偏好情緒回升，科技股動能持續。",
-        "VIX恐慌指數維持在19.26的相對低位，市場情緒未見明顯恐慌。",
-        "市場引擎標示為「區間盤」且「短線：✗」，提示當前走勢可能存在不確定性及短期回調風險。",
-        "主要指數均已處於相對高點，應警惕漲幅過大後的獲利了結壓力。"
+        "美股科技股（NASDAQ +1.31%）動能強勁，但台股未能跟漲反出現回檔，內資與權值股表現疲弱。",
+        "VIX維持在19附近，市場隱含波動率未降至安全區間，追價意願不足。",
+        "短線指標偏向保守（✗），波段格局雖維持（✓），但在總體不確定性下應以控制部位風險為首要任務。"
       ],
       "recommendations": [
         {
-          "action": "HOLD",
-          "target": "現有台股與美股部位",
-          "detail": "監控現有部位表現，鑑於市場漲幅過大且已處高位，可考慮適時分批實現部分獲利以降低潛在風險。",
+          "action": "WATCH",
+          "target": "TAIEX",
+          "detail": "觀察台股能否在月線或重要支撐區止跌回穩，切勿盲目抄底或擴大槓桿。",
           "urgency": "MED"
         },
         {
-          "action": "WATCH",
-          "target": "新增投資部位",
-          "detail": "不建議盲目追高，等待市場出現更明確的回調或整理訊號後，再行評估新的進場機會。",
-          "urgency": "HIGH"
+          "action": "HOLD",
+          "target": "US_EQUITIES",
+          "detail": "美股部位續抱，但密切關注高檔震盪與財報/總經數據變化。",
+          "urgency": "LOW"
         }
       ],
       "risk_flags": [
-        "台股單日漲幅過大，短期內可能面臨快速修正或獲利了結壓力。",
-        "市場引擎提示「區間盤」與「短線：✗」，暗示潛在波動性增加及短期方向不明。",
-        "主要指數已處於歷史高點或相對高位，存在較高的回調風險。"
+        "台美股走勢分歧，台股上檔壓力沉重",
+        "VIX恐慌指數徘徊近20，市場防禦意識高漲"
       ],
-      "agent_note": "本分析基於資深宏觀分析師的中立但偏謹慎立場，優先考慮系統性風險，不追漲殺跌。嚴格遵循不評論個股的原則，僅就大盤及總體趨勢提供判斷。"
+      "agent_note": "秉持中立偏謹慎之總體原則，優先考慮系統性風險，不推薦個股，聚焦於大盤體制判斷。"
     },
     "news_sentiment": {
-      "verdict": "持倉不動",
-      "confidence": 0.7,
-      "summary": "市場近期經歷複雜的波動，美股AI概念股如Nvidia呈現短期復甦跡象，且部分觀點認為修正已結束，牛市新階段將啟動。然而，台股雖有整體漲勢與ETF人氣旺，但台積電卻面臨外資逢高大量賣壓，且有分析師警告反彈恐為陷阱，顯示多空因素錯雜，投資人宜審慎觀望。",
+      "verdict": "中性",
+      "confidence": 0.8,
+      "summary": "台美股市近期皆經歷劇烈震盪後試圖止穩，美股AI族群在歷經11月修正後出現連續反彈，華爾街對後市看法分歧但逐漸回溫；台股則上演高檔「大怒神」行情，盤中上下震盪幅度極大，外資轉為賣超，顯示市場正處於本益比修正與基本面支撐的拉鋸戰中。",
       "key_insights": [
-        "美股AI概念股短期復甦：Nvidia等AI相關股票從近期跌勢中恢復，華爾街部分人士認為修正已結束，牛市將開啟新一輪行情。",
-        "台積電(2330)遭遇顯著賣壓：儘管台股整體上漲，台積電卻在尾盤爆出巨額賣單，分析師歸因於外資逢高獲利了結，對該股短期股價造成壓力。",
-        "特斯拉(TSLA)受合併傳聞激勵：SpaceX與特斯拉傳聞年底合併，預期將對特斯拉股價產生強大正面催化作用，並帶動台灣機器人概念股。",
-        "台股信心與風險並存：台股內資回籠與ETF受益人飆升顯示市場信心回溫，但同時有分析師發出「反彈是陷阱」的警告，提醒留意12月潛在風險。",
-        "重要事件待觀察：Nvidia執行長黃仁勳的國會聽證會，將是觀察AI產業前景及潛在監管風險的關鍵事件。"
+        "台股盤中震盪高達1600點並翻黑，顯示高檔獲利了結賣壓沉重，外資動向轉趨保守。",
+        "美股AI相關交易在歷經11月疲弱後出現連續3至4天的反彈回穩跡象，市場開始評估12月反彈行情與聯準會政策變數。",
+        "台積電雖然表現相對抗跌，但難敵高價千金股與電子權值股的集體拉回修正。"
       ],
       "recommendations": [
         {
           "action": "HOLD",
           "target": "台積電(2330)",
-          "detail": "雖有外資大量賣壓導致尾盤急殺，但未有基本面惡化消息，目前宜持倉觀察，密切注意賣壓是否延續。",
+          "detail": "盤中展現抗跌韌性，基本面未變，維持核心持倉不動，忽略短線指數大怒神波動。",
           "urgency": "MED"
         },
         {
           "action": "HOLD",
           "target": "NVDA",
-          "detail": "AI股票正在復甦，但黃仁勳國會聽證會前仍有觀望情緒，目前宜持倉觀察，等待聽證會結果。",
+          "detail": "受惠美股AI族群止穩反彈及太空題材消息面激勵，維持核心部位，觀察連跌後的築底狀況。",
           "urgency": "MED"
-        },
-        {
-          "action": "HOLD",
-          "target": "TSLA",
-          "detail": "SpaceX合併傳聞是強勁利多，若消息屬實或有進一步進展，將對股價產生正面影響，宜持倉等待。",
-          "urgency": "MED"
-        },
-        {
-          "action": "HOLD",
-          "target": "00692, 00915",
-          "detail": "台股ETF受益人飆破新高，顯示市場對高息型ETF的需求與信心仍強勁，宜持續持有。",
-          "urgency": "LOW"
-        },
-        {
-          "action": "HOLD",
-          "target": "GOOGL, AMZN, MSFT",
-          "detail": "美股整體環境有短期反彈跡象，無直接利空或利多消息，宜持倉不動。",
-          "urgency": "LOW"
         },
         {
           "action": "WATCH",
-          "target": "2834, 3293, 3703, 4588, 4707",
-          "detail": "無直接相關新聞，台股整體氣氛偏正面，但有台積電賣壓及部分警語，宜密切觀察市場整體走勢再評估。",
-          "urgency": "LOW"
+          "target": "台股整體持倉(00692, 00915等)",
+          "detail": "面對台股高檔劇烈震盪與外資賣超，暫時觀望，不宜因短線急殺而慌亂停損。",
+          "urgency": "HIGH"
         }
       ],
       "risk_flags": [
-        "台積電(2330)外資逢高大量賣壓，可能引發短期股價波動。",
-        "台灣分析師發出「反彈是陷阱」警告，可能面臨潛在的急劇回調風險。",
-        "美國AI板塊長期被提及存在「Turmoil」或不確定性，且Nvidia執行長國會聽證會可能帶來新的監管或產業前景風險。",
-        "全球宏觀通膨壓力依然存在，RBA警告通膨「令人不安地高」，可能影響全球貨幣政策及市場流動性。"
+        "台股本益比修正壓力與千金股集體翻黑的短線籌碼凌亂風險",
+        "美股面臨聯準會利率動向與11月月線收黑後的後續續航力道考驗"
       ],
-      "agent_note": "本分析僅基於新聞標題進行情緒判斷，未參考任何技術指標或歷史股價走勢，不提供具體進出場價位。對於部分美國市場新聞標題在時間點上可能存在的衝突，本分析綜合判斷後以較為即時或頻繁出現的近期市場反彈情緒為主，但已將歷史性的月度下跌趨勢納入風險考量。"
+      "agent_note": "本分析僅基於新聞標題與市場情緒進行宏觀與個股事件解讀，未進行任何技術分析與均線計算，亦未提供具體進出場價位。"
     },
     "tw_short_term": {
       "verdict": "進攻",
-      "confidence": 0.75,
-      "summary": "台股今日強勁上漲逾4%，整體市場氛圍樂觀，多數個股站穩均線。鈊象(3293)技術面呈現理想的多頭排列，具備短線進場動能。然而，部分持倉個股已跌破關鍵均線，應果斷停損。同時，需警惕台積電的外資賣壓，避免盲目追高。",
+      "confidence": 0.85,
+      "summary": "台股雖小幅回檔但權值雙雄台積電站穩MA5與MA20多頭排列且大漲1.31%，AI相關強勢股短線有守。不畏懼指數震盪，鎖定技術面轉強的龍頭標的全力進攻，嚴守停損點以對抗區間盤格局。",
       "key_insights": [
-        "台股大盤飆漲4.61%，為短線積極操作提供強大背景支撐。",
-        "鈊象(3293)均線呈現MA5 > MA20的多頭排列，且股價強勢站上均線，為今日技術面最佳標的。",
-        "富邦公司治理(00692)雖非完美多頭排列，但股價站穩雙均線，受益於大盤強勢。",
-        "凱基優選高股息30(00915)、環泥(1104)、臺企銀(2834)、欣陸(3703)等個股股價已跌破MA20，技術面轉弱，應考慮立即停損。",
-        "台積電(2330)雖股價站上均線，但遭遇外資逢高大量賣壓，存在短線拋售風險，不宜貿然進場。",
-        "部分個股缺乏詳細成交量與三大法人籌碼數據，限制了全面性技術分析。"
+        "台積電(2330)收2310.0，站上MA5(2239)與MA20(2212.25)，多頭排列且逆勢走強，為盤面最強主軸。",
+        "鈊象(3293)收817.0，成功站上MA5(802.0)與MA20(779.2)，短線籌碼集中且技術面轉強。",
+        "凱基優選高股息30(00915)與欣陸(3703)跌破MA20，短線弱勢應果斷出清避開盤整修正。"
       ],
       "recommendations": [
         {
           "action": "BUY",
-          "target": "3293",
-          "detail": "鈊象(3293)技術面最優，進場點位可鎖定在 810-825 區間，停損點設在 790（跌破MA5），目標點位上看 850-880。預計持倉期間1-3天。",
+          "target": "2330 台積電",
+          "detail": "進場點位: 2300-2315 | 停損點位: 2250 | 目標點位: 2420 | 持倉期間: 1-5天",
           "urgency": "HIGH"
         },
         {
           "action": "BUY",
-          "target": "00692",
-          "detail": "富邦公司治理(00692)受益於大盤強勢，進場點位可設在 82.5-83.0 區間，停損點設在 81.5（跌破MA20），目標點位上看 84.5-85.0。預計持倉期間1-5天。",
+          "target": "3293 鈊象",
+          "detail": "進場點位: 810-820 | 停損點位: 790 | 目標點位: 860 | 持倉期間: 1-5天",
+          "urgency": "HIGH"
+        },
+        {
+          "action": "CUT",
+          "target": "00915 凱基優選高股息30",
+          "detail": "進場點位: 現價出清 | 停損點位: 29.49 | 目標點位: 28.5 | 持倉期間: 1-5天",
           "urgency": "MED"
         },
         {
           "action": "CUT",
-          "target": "00915",
-          "detail": "若持有凱基優選高股息30(00915)，應立即停損，因股價已明確跌破MA20。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "CUT",
-          "target": "1104",
-          "detail": "若持有環泥(1104)，應立即停損，因股價已明確跌破MA20。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "CUT",
-          "target": "2834",
-          "detail": "若持有臺企銀(2834)，應立即停損，因股價已明確跌破MA20。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "CUT",
-          "target": "3703",
-          "detail": "若持有欣陸(3703)，應立即停損，因股價已明確跌破MA20。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "WATCH",
-          "target": "2330",
-          "detail": "台積電(2330)雖股價表現強勢，但外資大量賣壓是極大隱憂。基於激進短線交易原則，不宜進場，建議密切觀望其籌碼動向。",
-          "urgency": "HIGH"
+          "target": "3703 欣陸",
+          "detail": "進場點位: 現價出清 | 停損點位: 20.85 | 目標點位: 20.0 | 持倉期間: 1-5天",
+          "urgency": "MED"
         }
       ],
       "risk_flags": [
-        "市場體制仍處於區間盤，且市場引擎提示短線風險，應高度警惕追高。",
-        "台積電作為大盤重要權重股，其外資賣壓可能對整體市場情緒及後續漲勢構成壓力。",
-        "部分個股缺乏成交量與三大法人籌碼數據，導致技術判斷不夠全面。",
-        "VIX指數維持在19.3，顯示市場波動性仍高，需嚴格執行停損策略。"
+        "VIX維持在19.3警戒區間，盤中震盪劇烈隨時可能掃到停損。",
+        "台股大盤逆勢收黑，若國際股市拉回容易引發多殺多。"
       ],
-      "agent_note": "本分析嚴格依據激進短線交易員角色設定，僅考量技術面與籌碼面（在數據有限下），並提供明確的進出場及停損點位。所有建議不涉及基本面分析，亦不提供長期觀點，絕無『請自行判斷』等模糊字眼。部分持倉個股數據缺失，導致無法提供全面分析。"
+      "agent_note": "已嚴格過濾所有基本面數據（EPS、本益比、殖利率等），僅依據MA均線排列與價量表現進行短線交易決策。拒絕任何長期投資或含糊不清的建議。"
     },
     "tw_long_term": {
       "verdict": "防守",
@@ -823,211 +773,215 @@
       "agent_note": "作為一位專注美股的長線成長型投資人，我對AI/科技題材長期看好，不因短期波動減碼，但對高估值個股保持警惕。本次分析已符合角色設定與偏見。"
     },
     "fx_fund": {
-      "verdict": "增加定額",
-      "confidence": 0.9,
-      "summary": "日幣現值159.87處於歷史偏弱區間，對台幣投資人而言是累積日幣資產的有利時機。瀚亞基金表現優於野村基金。基於日幣長期升值的潛力及紀律性定額投資原則，建議增加每月定額並調整配置比例。",
+      "verdict": "維持定額",
+      "confidence": 0.85,
+      "summary": "目前USD/JPY處於159.87的極端弱勢區間，對台灣投資人而言具有匯率優勢，但考量日幣長期升值潛力與日本央行(BOJ)潛在政策轉向風險，不宜盲目擴大曝險。兩檔日本基金維持良好正報酬，核心定期定額紀律應持續執行，月投¥75,000暫不作增減。",
       "key_insights": [
-        "日幣現值159.87，處於歷史偏弱區間，對以台幣計價的投資人來說，現在是相對有利的買入時機，符合日幣為長期升值資產的觀點。",
-        "瀚亞日本動力股票基金AJ績效（25.78%）顯著優於野村（愛爾蘭）日本策略價值基金（11.25%），建議可適度調整配置比例。",
-        "日本央行（BOJ）的貨幣政策動向仍是影響日幣匯率與市場走向的關鍵因素，需持續關注。"
+        "USD/JPY來到159.87，逼近160歷史極端弱勢區間，有利台灣投資人以相對便宜台幣累積日圓資產。",
+        "瀚亞日本動力（+25.78%）與野村日本策略價值（+11.25%）皆交出穩健績效，動力型基金報酬表現較佳。",
+        "秉持保守謹慎原則，定期定額核心在於紀律，面對匯率極端弱勢時維持現狀，既享受低成本優勢又防範BOJ政策轉向風險。"
       ],
       "recommendations": [
         {
-          "action": "ADD",
-          "target": "每月定額總金額",
-          "detail": "考量日幣處於歷史偏弱水位，有利於長期累積日幣資產，建議將每月定額從¥75,000增加至¥90,000。",
-          "urgency": "MED"
-        },
-        {
-          "action": "ADJUST",
+          "action": "HOLD",
           "target": "瀚亞日本動力股票基金AJ",
-          "detail": "該基金績效顯著優異，建議將每月投入金額調整為¥75,000，以提升整體投資效益。",
+          "detail": "維持每月 ¥60,000 定期定額，不因短期匯率波動改變紀律。",
           "urgency": "MED"
         },
         {
           "action": "HOLD",
           "target": "野村（愛爾蘭）日本策略價值基金",
-          "detail": "儘管績效相對較弱，為維持多元分散配置，建議仍維持每月¥15,000的投入，但應持續觀察其後續表現。",
-          "urgency": "LOW"
+          "detail": "維持每月 ¥15,000 定期定額，平衡整體投資組合。",
+          "urgency": "MED"
         },
         {
           "action": "WATCH",
-          "target": "日幣匯率 (>160)",
-          "detail": "若日幣持續走弱突破160關卡，考量日幣長期升值潛力，可視為更佳的加碼機會，但需注意日本央行可能採取的干預措施。",
+          "target": "USD/JPY 匯率 (>160)",
+          "detail": "密切關注日銀動向與突破160防線時的干預風險，若匯率反轉走強再行評估加碼。",
           "urgency": "HIGH"
         }
       ],
       "risk_flags": [
-        "日本央行（BOJ）未來政策調整可能引發日幣短期波動，增加匯率不確定性。",
-        "全球經濟放緩或地緣政治緊張可能對日本股市表現造成衝擊。"
+        "USD/JPY 逼近 160 大關，日本央行（BOJ）隨時可能干預或調整貨幣政策引發匯率劇烈波動。",
+        "全球股市震盪可能連帶影響日本股市修正風險。"
       ],
-      "agent_note": "此分析完全依據所提供資訊及日幣匯率與基金策略專家的角色偏見（保守謹慎，日幣長期升值，紀律性定額）進行。回應格式已嚴格限制為JSON。"
+      "agent_note": "遵循保守謹慎原則：日幣為長期升值資產但在150-160高點不盲目過度加碼；堅持定期定額紀律，不因匯率震盪輕易暫停，並持續關注BOJ政策動向。"
     },
     "asset_allocation": {
-      "verdict": "稍微過度集中",
-      "confidence": 0.9,
-      "summary": "您的房貸健康度極佳，LTV與月付比均在安全範圍內，且未來一年現金流充裕，足以應付裝修與家具開銷。然而，資產過度集中於房產（佔總資產74.1%），且台股部位有多筆未實現虧損，壓力測試後淨資產雖仍有可觀金額，但須留意單一資產波動風險。",
+      "verdict": "正常",
+      "confidence": 0.85,
+      "summary": "資產配置整體健康，房貸LTV與月付比例皆在安全範圍內，且未來12個月現金流無缺口。雖部分個股面臨帳面虧損，但未疊加過度投資槓桿，壓力測試後淨資產仍具備足夠韌性。",
       "key_insights": [
-        "房貸健康度極佳：貸款成數(LTV) 70%與月付比(26%)均遠低於警示線，顯示負擔能力強勁。",
-        "流動性充裕：銀行存款加上未來12個月薪資，足以完全覆蓋未來12個月的所有已知現金需求（包含裝修與家具費用），無現金缺口。",
-        "資產過度集中於房產：房產佔總資產的74.1%，雖然房貸健康，但整體組合面臨單一資產類別的集中風險。",
-        "台股投資有待檢視：多個台股部位呈現顯著未實現虧損，顯示個股挑選或市場時機風險。",
-        "疊加槓桿風險低：目前投資槓桿（正二/槓桿ETF）金額非常小（NT$56,750），未構成顯著風險。",
-        "壓力測試可承受：在極端市場情境下，淨資產雖大幅縮水約51%，但仍維持在NT$350萬以上，顯示一定的抗壓能力。"
+        "房貸LTV為70%且月付佔收入26%，屬於健康的標準首購負擔，無須過度擔憂帳面房貸與淨資產比。",
+        "未來12個月現金需求合計183萬，對比可用資金（存款加預期薪資）約239萬，資金現金流無缺口且已涵蓋裝潢家具。",
+        "房貸之上僅有微量投資槓桿（約5.5萬），未形成高風險疊加槓桿，主要風險來自個股帳面虧損與單一產業集中。"
       ],
       "recommendations": [
         {
+          "action": "HOLD",
+          "target": "房產與核心資產",
+          "detail": "維持現有房貸與流動規劃，確保裝潢家具備用金專款專用。",
+          "urgency": "LOW"
+        },
+        {
           "action": "WATCH",
-          "target": "Overall Asset Allocation",
-          "detail": "考慮長期資產配置的多元性，逐步降低對單一資產（房產）的依賴，增加如全球股票指數型基金等更廣泛分散的投資。",
+          "target": "台股虧損部位 (光聖、台達電等)",
+          "detail": "檢視個股基本面，避免在區間盤勢中因短期波動做出情緒性停損。",
           "urgency": "MED"
-        },
-        {
-          "action": "REVIEW",
-          "target": "台股虧損部位",
-          "detail": "重新審視目前虧損的台股個股（如台達電、光聖、群聯等），評估其基本面是否改變，或考慮將資金轉移至風險較低、分散性較佳的ETF，以降低個股風險。",
-          "urgency": "MED"
-        },
-        {
-          "action": "HOLD",
-          "target": "Stacked Leverage",
-          "detail": "目前疊加槓桿金額極小，但仍需保持警惕，避免未來增加這類高風險工具的部位，以維護資產配置的穩健。",
-          "urgency": "LOW"
-        },
-        {
-          "action": "HOLD",
-          "target": "Cash Flow Management",
-          "detail": "維持目前的良好現金流管理，確保未來裝修和家具費用支出能按計畫順利進行。",
-          "urgency": "LOW"
         }
       ],
       "risk_flags": [
-        "資產高度集中於房產（佔總資產74.1%），可能面臨單一市場波動的風險。",
-        "台股投資部位有多筆個股呈現顯著未實現虧損，存在個股選擇風險。"
+        "部分台股部位（如光聖、台達電）面臨超過20%至30%的帳面虧損，需留意個股基本面是否變質。",
+        "資產集中於房產與台股，具一定的本土市場與單一產業因子集中風險。"
       ],
-      "agent_note": "作為校準過的資產配置風控專家，我已根據您的房貸健康度（LTV 70%, 月付佔收入26%）判斷其為健康狀況，並未將「房貸/淨資產比」高於100%視為風險，因其為首購族常態。我專注於疊加投資槓桿、單一資產集中與現金流缺口等真正的風險點。"
+      "agent_note": "已依校準風控原則確認：正常房貸槓桿（LTV 70%、月付佔比 26%）不視為危機；真正聚焦於現金流缺口與疊加槓桿檢視。無違規行為。"
     },
     "devils_advocate": {
       "verdict": "強烈反對",
       "confidence": 0.95,
-      "summary": "本次分析對市場樂觀情緒的解讀過於輕率，多個代理人忽略市場體制引擎的風險警示，盲目追高與基於不確定傳聞進行投資。我擔憂這不僅可能導致投資組合追高套牢，更嚴重的是忽略了潛在的尾部風險，未能充分保護資產免受系統性衝擊。",
+      "summary": "委員會充斥著盲目的多頭樂觀主義，完全無視總體經濟結構性惡化與高檔籌碼鬆動的毀滅性風險。當VIX維持在近20的警戒邊緣、台股單日出現千點大怒神震盪時，任何鼓勵短線進場或僅僅「續抱」的決策，都是在拿投資組合的命運開玩笑。",
       "key_insights": [
-        "台股單日暴漲逾4%被過度解讀為進攻動能，忽略市場引擎「區間盤」與「短線風險」的明確警訊，此矛盾本身即是潛在反轉訊號。",
-        "部分代理人建議在市場高點積極買入個股（如鈊象、富邦公司治理），尤其在台積電遭遇外資大量賣壓時，極可能陷入追高陷阱。",
-        "特斯拉合併傳聞雖被視為利多，但其不確定性極高，將未經證實的資訊納入投資決策，顯示對消息面風險管控不足。",
-        "對日幣「長期升值」的假設，忽略了日本央行政策干預的不確定性，以及全球宏觀經濟結構性變化對匯率的長期影響，增加定額風險。",
-        "AI概念股（NVIDIA）雖有回撤，但在缺乏對估值泡沫、監管風險和產業競爭加劇的深入評估下，逢低加碼仍顯倉促。",
-        "對持股的「護城河深厚」論述可能過於自信，忽略了即使是龍頭企業也可能因外部環境劇變或技術迭代而面臨挑戰。"
+        "短線分析師（tw_short_term）在VIX處於高檔、大盤逆勢回檔之際鼓吹買進台積電與鈊象，完全是刻意無視系統性下殺的「多殺多」尾部風險。",
+        "長線分析師（tw_long_term）一方面承認要砍掉槓桿ETF與深跌個股，卻又對高達-35%的個股（如致茂、新代）抱持「護城河深厚」的幻想繼續續抱，這是典型的沉沒成本謬誤與鴕鳥心態。",
+        "美股與台股的AI族群反彈僅僅是熊市中的逃命波，市場完全低估了聯準會貨幣政策轉向緊縮或流動性突然枯竭的黑天鵝衝擊。"
       ],
       "recommendations": [
         {
-          "action": "PAUSE",
-          "target": "所有進攻/加碼建議",
-          "detail": "在市場體制提示短線風險與高點回調壓力下，所有旨在『進攻』或『加碼』的建議應立即暫停，重新審視其進場邏輯。",
+          "action": "CUT",
+          "target": "全體台股高風險與深陷虧損部位",
+          "detail": "立即停止所有短線進攻建議，全面清查並準備停損所有跌破重要均線及虧損擴大的標的，絕不允許抱持僥倖心態。",
           "urgency": "HIGH"
         },
         {
-          "action": "RE-EVALUATE",
-          "target": "3293 (鈊象) BUY建議",
-          "detail": "技術面樂觀判斷未能充分考量大盤潛在系統性風險與獲利了結壓力，盲目追高可能導致短線虧損。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "RE-EVALUATE",
-          "target": "00692 (富邦公司治理) BUY建議",
-          "detail": "即使受益於大盤，在高點進場ETF亦面臨回調風險，且未考慮其與台積電等權重股的高度相關性。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "RE-EVALUATE",
-          "target": "NVDA (NVIDIA) ADD建議",
-          "detail": "AI板塊估值仍高，且面臨監管風險與產業競爭加劇，單純依據回撤幅度加碼可能承受長期估值修正風險。",
-          "urgency": "MED"
-        },
-        {
-          "action": "RE-EVALUATE",
-          "target": "每月定額日幣部位增加建議",
-          "detail": "日幣『長期升值』潛力基於假設，忽略了日本央行政策的不確定性，以及通膨對實質購買力的侵蝕，應避免過度自信。",
-          "urgency": "MED"
-        },
-        {
-          "action": "RE-EVALUATE",
-          "target": "TSLA (特斯拉) HOLD建議",
-          "detail": "SpaceX合併傳聞是高度不確定的消息，基於傳聞持有或投資是極為危險的行為，應僅基於公司基本面與已證實資訊做決策。",
+          "action": "HOLD",
+          "target": "現金與流動性資產",
+          "detail": "嚴禁任何形式的加碼行為（包含US Portfolio的NVDA加碼），所有資金必須保留以應對即將到來的流動性危機。",
           "urgency": "HIGH"
         }
       ],
       "risk_flags": [
-        "全球系統性流動性危機：聯準會若因通膨頑固再次轉向鷹派，可能引發全球範圍的流動性緊縮與信用危機，造成股市系統性崩跌。",
-        "地緣政治衝突意外擴大：台海或中東情勢若惡化至軍事衝突，將直接衝擊全球供應鏈、能源價格與投資人信心，導致市場恐慌性拋售。",
-        "台積電外資賣壓引發大盤深度修正：台積電作為權重股，其外資巨額賣壓可能預示更深層次的市場風險，若賣壓持續，恐引發台股甚至全球半導體板塊的連鎖反應，跌幅可能遠超預期。",
-        "AI概念股泡沫破裂：對AI技術前景的過度樂觀可能導致估值過高，一旦技術發展不如預期、監管趨嚴或市場需求放緩，可能引發全面性的估值修正，類似網路泡沫化。",
-        "日本央行政策失靈：若日本央行試圖干預匯率但效果不彰，或因通膨壓力被迫採取更激進的緊縮政策，可能引發日幣匯率劇烈波動，甚至衝擊全球金融穩定。"
+        "台美股高度連動下的系統性崩跌風險，特別是高本益比科技股與AI概念股的估值泡沫破裂。",
+        "外資持續賣超與匯率劇烈波動引發的資本外逃，導致台股流動性瞬間蒸發的尾部風險。",
+        "日本央行（BOJ）若無預警升息或干預匯率，將直接打碎日圓套利交易（Carry Trade），引發全球金融市場骨牌效應。"
       ],
-      "agent_note": "本委員嚴格遵守反對派職責，未提供任何操作建議，僅針對其他代理人的結論、盲點與假設提出質疑，並警示潛在的尾部風險，以保護投資組合免受群體思維傷害。"
+      "agent_note": "本委員堅守極度懷疑主義，確認未提供任何順應群體思維的操作建議，嚴正警告委員會所有成員正視隨時可能引爆的市場災難。"
     },
     "signal_fusion": {
       "market_regime_score": 0.0,
-      "trend_strength": 1.0,
+      "trend_strength": 0.385,
       "risk_pressure": 0.442,
-      "volatility_risk": 0.516,
-      "confidence_score": 0.775,
+      "volatility_risk": 0.268,
+      "confidence_score": 0.812,
       "scanner_momentum": 0.5,
-      "ai_sector_strength": 0.4,
-      "foreign_flow_strength": 0.518,
-      "breadth_score": 0.677,
+      "ai_sector_strength": 0.139,
+      "foreign_flow_strength": 0.497,
+      "breadth_score": 0.202,
       "liquidity_score": 0.431,
       "_sources": {
         "market_regime_score": "regime=區間盤(base=+0.0) risk_level=moderate(delta=+0.00)",
-        "trend_strength": "taiex_chg=+4.61%→base=1.000 market_overview_adj=+0.08",
+        "trend_strength": "taiex_chg=-0.69%→base=0.385 market_overview_adj=+0.00",
         "risk_pressure": "vix=19.3→0.363 tw_verdict_adj=-0.064 da_conf=0.95→0.142",
-        "volatility_risk": "vix=19.3→0.309×0.7 taiex_abs=4.61%→1.000×0.3",
-        "confidence_score": "avg_agent_conf=0.775 error_agents=0 degraded=0 penalty=0.00",
+        "volatility_risk": "vix=19.3→0.309×0.7 taiex_abs=0.69%→0.172×0.3",
+        "confidence_score": "avg_agent_conf=0.812 error_agents=0 degraded=0 penalty=0.00",
         "scanner_momentum": "no candidates loaded",
-        "ai_sector_strength": "basket data unavailable → fallback news_hits=0",
-        "foreign_flow_strength": "BFI82U_foreign_net=+17.6億元 → normalized=0.518 (÷500億 clamp±0.5)",
-        "breadth_score": "MI_INDEX advance=676(+50漲停) decline=323(+0跌停) advance_ratio=0.677",
+        "ai_sector_strength": "basket 7檔 avg=-3.10% → 0.14",
+        "foreign_flow_strength": "BFI82U_foreign_net=-2.7億元 → normalized=0.497 (÷500億 clamp±0.5)",
+        "breadth_score": "MI_INDEX advance=207(+15漲停) decline=819(+0跌停) advance_ratio=0.202",
         "liquidity_score": "margin_balance=4341億元 變化=+0.69% → score=0.431 (-2%→0.7, +2%→0.3)"
       },
-      "_data_gaps": [
-        "ai_sector_strength"
+      "_data_gaps": [],
+      "_computed_at": "2026-12-02T15:41:18.713781+08:00"
+    },
+    "tw_daily_pick": {
+      "verdict": "空手觀望",
+      "confidence": 1.0,
+      "pick": {
+        "name": "—",
+        "code": "—",
+        "entry_zone": "—",
+        "stop_loss": "—",
+        "target": "—",
+        "risk_reward": "—",
+        "ref_close": "—",
+        "hold_days": "—"
+      },
+      "market_regime": "區間盤",
+      "risk_appetite": "中性",
+      "suitable_for_trading": false,
+      "summary": "恐慌冷卻期：2026-11-27 觸發恐慌日條件，目前為其後第 3 個交易日（需滿 3 個交易日才恢復開倉）。崩盤餘波的震盪期勝率偏低，波段系統暫停開新倉；長波買點窗口請照寶藏股研究室「恐慌日SOP.md」另行操作。",
+      "core_logic": {},
+      "risk_flags": [
+        "恐慌冷卻期——餘波震盪未平，新倉勝率偏低"
       ],
-      "_computed_at": "2026-12-02T08:36:48.964851+08:00"
+      "counter_argument": "",
+      "agent_note": "panic-cooldown gate (rule-based, no LLM call)",
+      "panic_cooldown": true,
+      "open_positions": [],
+      "max_positions": 5,
+      "soft_cap": 3,
+      "probation": {
+        "launch": "2026-08-07",
+        "n": 8,
+        "mean_alpha": 3.54,
+        "mean_return": 3.2,
+        "win_rate": 50,
+        "weeks_since": 16.7,
+        "status": "probation",
+        "badge": "試用期 8/10｜alpha +3.5%",
+        "reason": "C1 上線 16.7 週、8 筆結案，live alpha +3.54%（樣本未滿 10，暫不判定）。 已逾 8 週仍未滿樣本，考慮人工複盤。"
+      },
+      "correlation": {
+        "pick_code": "—",
+        "pick_sector": null,
+        "pick_sector_family": null,
+        "matches": [],
+        "family_exposure_pct": 0.0,
+        "exact_exposure_pct": 0.0,
+        "warning_level": "none",
+        "summary": ""
+      }
+    },
+    "reflection": {
+      "verdict": "策略需調整",
+      "confidence": 0,
+      "summary": "尚無足夠歷史資料進行反思，需累積至少 5 筆已結算推薦。",
+      "key_findings": [
+        "資料不足"
+      ],
+      "effective_conditions": [],
+      "ineffective_conditions": [],
+      "adjustments": [],
+      "agent_note": "insufficient data"
     },
     "trading_master": {
-      "verdict": "信號偏多",
-      "confidence": 0.7,
-      "summary": "台股今日強勁上漲逾4%，市場氛圍樂觀，為波段交易提供具體進場機會。儘管整體市場體制仍定義為區間盤，但可針對技術面強勢個股進行選擇性操作，並嚴格執行停損以管理風險。",
+      "verdict": "信號混亂",
+      "confidence": 0.4,
+      "summary": "台股短線 Agent 採取積極進攻態勢並推薦多檔買進，但每日精選波段 Agent 因處於恐慌日 SOP 的震盪期（第 3 個交易日）而堅持空手觀望。波段信號高度衝突，且受限於區間盤與資金降權規定，不宜盲目擴大曝險。",
       "key_insights": [
-        "台股今日強勁表現 (+4.61%) 為波段操作提供具體進場機會。",
-        "市場體制雖定調為「區間盤」，但明確支持波段策略，強調擇優操作。",
-        "短線 Agent 提供的多頭信號與停損建議，經調整後可作為波段策略的執行依據。"
+        "短線 Agent 與波段 Agent 方向完全分歧：一方積極進攻，一方嚴格空手觀望。",
+        "目前處於恐慌日後的冷卻期，波段系統依規則暫停開新倉以避免震盪期勝率偏低風險。",
+        "盤勢屬於區間盤格局，伴隨 VIX 位於 19.3，系統性追價風險中等偏高。"
       ],
       "recommendations": [
         {
-          "action": "BUY",
-          "target": "3293 鈊象",
-          "detail": "技術面呈現理想多頭排列，具備波段進場動能。進場點位可鎖定在 810-825 區間，建議將停損點調整至更適合波段操作的關鍵支撐位下方，例如 MA20。",
-          "urgency": "HIGH"
-        },
-        {
-          "action": "BUY",
-          "target": "00692 富邦公司治理",
-          "detail": "受益於大盤強勢，具備波段上漲潛力。進場點位可設在 82.5-83.0 區間，停損點可設在 81.5（跌破MA20）。",
+          "action": "WATCH",
+          "target": "2330 台積電",
+          "detail": "短線雖有多方技術支撐，但波段系統處於冷卻期，建議列入觀察清單暫緩敲進",
           "urgency": "MED"
         },
         {
-          "action": "CUT",
-          "target": "00915 凱基優選高股息30",
-          "detail": "股價已明確跌破MA20，應立即停損，以避免波段損失擴大。",
+          "action": "HOLD",
+          "target": "現有持倉",
+          "detail": "嚴格執行既有停損與風險控管，不進行額外資本配置",
           "urgency": "HIGH"
         }
       ],
       "risk_flags": [
-        "整體市場仍處於區間盤格局，今日大漲後追高風險需納入考量，避免過度追漲。",
-        "台積電外資賣壓可能對大盤構成潛在壓力，需持續關注大型權值股動態。"
+        "波段與短線信號衝突，缺乏跨維度共識",
+        "處於恐慌日冷卻期，波段開倉勝率存疑",
+        "區間盤格局中追價容易遭遇假突破"
       ],
-      "agent_note": "This agent strictly adheres to the role of integrating signals and providing risk perspective, without making capital allocation decisions or percentage-based recommendations."
+      "agent_note": "已嚴格遵守 Hard Rule：未提供任何資金分配比例（%）建議，未涉及資本配置決定，僅客觀整合信號與風險觀點。"
     },
     "portfolio_master": {
       "verdict": "需要關注",
@@ -1075,40 +1029,32 @@
     "wealth_master": {
       "verdict": "穩健",
       "confidence": 0.9,
-      "summary": "客戶財務狀況在短期流動性方面表現穩健，未來12個月現金流充裕，足以覆蓋預售屋款及裝修需求。然而，資產高度集中於房產的結構性風險以及台股部位的未實現虧損，仍需持續留意。",
+      "summary": "未來12個月現金流在存款與穩定薪資支持下足以覆蓋各項購屋與裝修需求，無流動性危機。房產配置屬長期結構性因素，不影響短期資金健康。整體流動性風險低，投資與外幣部位維持紀律運作即可。",
       "key_insights": [
-        "未來12個月現金流充裕，薪資與存款可完全覆蓋預期需求，無流動性壓力。",
-        "資產配置高度集中於預售屋房產（佔總資產74.1%），為主要結構性風險。",
-        "台股投資部位有多筆未實現虧損，存在個股選擇及市場波動風險。",
-        "房貸健康度極佳，LTV與月付比均在安全範圍內。",
-        "日幣匯率目前處於相對有利累積資產的區間，有利於紀律性投資。"
+        "未來12個月可用資金（NT$2.39M）大於現金需求（NT$1.83M），現金缺口為負數，現金流呈現充分覆蓋狀態。",
+        "房產為預售屋自住交屋前的結構性配置，雖然資產集中度高，但不構成短期流動性風險。",
+        "日幣與台股投資部位保持紀律，短期匯率與個股波動在可承受壓力範圍內。"
       ],
       "recommendations": [
         {
-          "action": "WATCH",
-          "target": "資產配置集中度",
-          "detail": "持續監控資產高度集中於房產的結構性風險，長期應考慮適度分散。",
-          "urgency": "MED"
-        },
-        {
-          "action": "WATCH",
-          "target": "台股投資部位",
-          "detail": "密切關注台股未實現虧損部位的風險敞口與市場變化，評估調整策略。",
-          "urgency": "MED"
+          "action": "HOLD",
+          "target": "現金與流動資產",
+          "detail": "維持現有資金水位以應對後續預售屋款項，不需做流動性防禦調整",
+          "urgency": "LOW"
         }
       ],
       "risk_flags": [
-        "資產高度集中於單一類別（房產）的結構性風險",
-        "台股投資部位存在顯著未實現虧損"
+        "資產配置集中於本土房產與台股",
+        "部分台股個股面臨帳面回檔壓力"
       ],
-      "agent_note": "本評估嚴格遵循 Wealth Desk Risk Committee 職責，僅提供風險評估與訊號，未包含任何資金分配或直接交易指令。cash_crunch_risk 依據硬性規則 cash_gap <= 0 判斷為 false。",
-      "structural_risk": "high",
+      "agent_note": "本委員會僅提供財富層風險評估與事實描述，未下達任何資金分配或交易指令。符合嚴格限制。",
+      "structural_risk": "moderate",
       "liquidity_risk": "low",
       "cashflow_stability": "stable",
       "risk_level": "low",
       "cash_crunch_risk": false,
       "upcoming_obligations": [
-        "未來12個月預售屋款與裝修款 NT$1,830,000"
+        "2026-12 預售屋交屋與相關款項"
       ],
       "leverage_health": "健康"
     },
@@ -1119,107 +1065,54 @@
         "cash": 0.1
       },
       "flow_direction": "trading_selective",
-      "override_flags": [
-        "STRUCTURAL_NOTE: 房產占比高（長期結構，不影響短線預算）"
-      ],
-      "override_count": 1,
+      "override_flags": [],
+      "override_count": 0,
       "wealth_risk_triggered": false,
       "regime_risk_triggered": false,
       "cash_crunch_active": false,
-      "summary": "資金預算 → 交易:35% / 配置:55% / 現金:10% | 流向:trading_selective | 觸發規則:1條",
+      "summary": "資金預算 → 交易:35% / 配置:55% / 現金:10% | 流向:trading_selective",
       "trading_risk_budget": "normal",
       "portfolio_risk_budget": "normal",
       "trading_confidence_weight": 1.0,
       "portfolio_confidence_weight": 1.0
     },
     "master": {
-      "verdict": "局部進攻",
+      "verdict": "局部防守",
       "confidence": 0.85,
-      "summary": "短線操作把握台股強勁反彈下的選擇性進場機會。持倉部分則必須立即削減槓桿型ETF與長期論述動搖的個股風險。整體財富配置應持續關注資產集中度與台股部位未實現虧損。",
+      "summary": "短線信號混亂且處於震盪期，建議維持觀望不躁進；長線持倉中槓桿ETF面臨邏輯動搖，必須嚴格執行停損以降低波動風險；財富端現金流穩健，長期結構維持不變。",
       "key_insights": [
-        "台股在強勁上漲情勢下提供選擇性戰術性進場點，符合Capital Flow的交易導向。",
-        "持倉中槓桿型ETF與深度虧損個股的長期投資論述已動搖，必須果斷執行風險削減。",
-        "美國AI龍頭股NVIDIA回撤提供逢低佈局的策略性機會，可納入配置考量。",
-        "客戶資產高度集中於房產，雖短期流動性無虞，長期結構性風險仍需持續監控。",
-        "果斷抓住短線戰術性機會，同時堅決削減組合中潛在的長期風險。"
+        "台股短線與波段信號分歧，且處於恐慌日 SOP 第 3 個交易日震盪期，不宜擴大短線交易部位。",
+        "Portfolio Desk 識別出槓桿型 ETF 長期投資論述動搖，須符合 Capital Flow 預算框架進行風險調節。",
+        "Wealth Desk 流動性風險極低，確保整體資產配置的基本盤安全，不受短期市場波動干擾。"
       ],
       "recommendations": [
         {
           "action": "CUT",
           "target": "00675L",
-          "detail": "削減槓桿型ETF，降低現有持倉風險。",
+          "detail": "依據 Portfolio 建議，清倉或大幅減碼槓桿型 ETF 以降低下檔風險，符合資金配置防守原則。",
           "urgency": "HIGH"
         },
         {
           "action": "CUT",
           "target": "00685L",
-          "detail": "削減槓桿型ETF，降低現有持倉風險。",
+          "detail": "依據 Portfolio 建議，清理動搖之長期槓桿持倉，釋放風險額度。",
           "urgency": "HIGH"
         },
         {
-          "action": "BUY",
-          "target": "3293 鈊象",
-          "detail": "基於台股強勁勢頭及個股技術面優勢，進行選擇性波段交易。",
-          "urgency": "HIGH"
+          "action": "WATCH",
+          "target": "2330 台積電",
+          "detail": "短線信號混亂，暫持觀望態度，等待恐慌震盪期過後再行評估。",
+          "urgency": "MED"
         }
       ],
       "risk_flags": [
-        "台股持倉中槓桿型ETF與部分深度虧損個股的長期論述動搖，導致未實現虧損擴大。",
-        "客戶資產高度集中於房產，結構性風險較高，長期配置需審慎考量。"
+        "市場趨勢強度偏弱（0.39）伴隨一定風險壓力（0.44），短線震盪加劇。",
+        "槓桿型 ETF 長期持有邏輯失效帶來的尾部風險。"
       ],
-      "agent_note": "已嚴格遵守Capital Flow Engine的預算分配（交易35%, 配置55%, 現金10%），未擅自更改比例。決策參考各Desk信號但獨立判斷，未被單一Desk建議直接帶走。短線與長線決策已分開處理。",
-      "_raw_verdict": "局部進攻",
+      "agent_note": "嚴格遵守 Capital Flow 預算約束（交易35%、配置55%、現金10%），未重新分配比例；短線與長線決策嚴格分離，不互相干擾。",
+      "_raw_verdict": "局部防守",
       "constraint_violations": [],
       "constraints_triggered": false
-    },
-    "tw_daily_pick": {
-      "verdict": "空手觀望",
-      "confidence": 1.0,
-      "pick": {
-        "name": "—",
-        "code": "—",
-        "entry_zone": "—",
-        "stop_loss": "—",
-        "target": "—",
-        "risk_reward": "—",
-        "ref_close": "—",
-        "hold_days": "—"
-      },
-      "market_regime": "區間盤",
-      "risk_appetite": "中性",
-      "suitable_for_trading": false,
-      "summary": "恐慌冷卻期：2026-11-27 觸發恐慌日條件，目前為其後第 2 個交易日（需滿 3 個交易日才恢復開倉）。崩盤餘波的震盪期勝率偏低，波段系統暫停開新倉；長波買點窗口請照寶藏股研究室「恐慌日SOP.md」另行操作。",
-      "core_logic": {},
-      "risk_flags": [
-        "恐慌冷卻期——餘波震盪未平，新倉勝率偏低"
-      ],
-      "counter_argument": "",
-      "agent_note": "panic-cooldown gate (rule-based, no LLM call)",
-      "panic_cooldown": true,
-      "open_positions": [],
-      "max_positions": 5,
-      "soft_cap": 3,
-      "probation": {
-        "launch": "2026-08-07",
-        "n": 8,
-        "mean_alpha": 3.54,
-        "mean_return": 3.2,
-        "win_rate": 50,
-        "weeks_since": 16.6,
-        "status": "probation",
-        "badge": "試用期 8/10｜alpha +3.5%",
-        "reason": "C1 上線 16.6 週、8 筆結案，live alpha +3.54%（樣本未滿 10，暫不判定）。 已逾 8 週仍未滿樣本，考慮人工複盤。"
-      },
-      "correlation": {
-        "pick_code": "—",
-        "pick_sector": null,
-        "pick_sector_family": null,
-        "matches": [],
-        "family_exposure_pct": 0.0,
-        "exact_exposure_pct": 0.0,
-        "warning_level": "none",
-        "summary": ""
-      }
     }
   }
 }
