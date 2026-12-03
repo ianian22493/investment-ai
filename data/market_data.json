@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-02T16:31:26.764956+08:00",
+  "fetched_at": "2026-12-03T08:31:20.017553+08:00",
   "indices": {
     "taiex": {
-      "close": 41252.01,
-      "prev_close": 41540.04,
-      "change": -288.03,
-      "change_pct": -0.69
+      "close": 41540.04,
+      "prev_close": 41119.55,
+      "change": 420.49,
+      "change_pct": 1.02
     },
     "sp500": {
-      "close": 7404.2,
-      "prev_close": 7344.73,
-      "change": 59.47,
-      "change_pct": 0.81
+      "close": 7401.26,
+      "prev_close": 7404.2,
+      "change": -2.94,
+      "change_pct": -0.04
     },
     "nasdaq": {
-      "close": 24800.05,
-      "prev_close": 24479.21,
-      "change": 320.84,
-      "change_pct": 1.31
+      "close": 24689.01,
+      "prev_close": 24800.05,
+      "change": -111.04,
+      "change_pct": -0.45
     },
     "vix": {
-      "close": 19.83,
+      "close": 18.38,
       "prev_close": 19.26,
-      "change": 0.57,
-      "change_pct": 2.96
+      "change": -0.88,
+      "change_pct": -4.57
     }
   },
   "tw_stocks": {
@@ -124,7 +124,7 @@
         "ma60": 2366.83,
         "above_ma20": true,
         "above_ma60": false,
-        "vol_5d_avg": 45150329.0
+        "vol_5d_avg": 45227529.0
       }
     },
     "2536": {
@@ -250,58 +250,58 @@
   },
   "us_stocks": {
     "AMZN": {
-      "close": 262.48,
-      "change_pct": 1.45
+      "close": 262.47,
+      "change_pct": -0.0
     },
     "CELH": {
-      "close": 32.61,
-      "change_pct": 1.4
+      "close": 30.93,
+      "change_pct": -5.15
     },
     "GOOGL": {
-      "close": 299.98,
-      "change_pct": 1.63
+      "close": 291.63,
+      "change_pct": -2.78
     },
     "MELI": {
-      "close": 1551.04,
-      "change_pct": 0.59
+      "close": 1524.04,
+      "change_pct": -1.74
     },
     "MSFT": {
-      "close": 475.46,
-      "change_pct": -2.41
+      "close": 476.54,
+      "change_pct": 0.23
     },
     "NVDA": {
-      "close": 156.67,
-      "change_pct": 2.7
+      "close": 151.72,
+      "change_pct": -3.16
     },
     "ONDS": {
-      "close": 4.31,
-      "change_pct": 5.64
+      "close": 4.36,
+      "change_pct": 1.16
     },
     "RBRK": {
-      "close": 100.85,
-      "change_pct": -13.6
+      "close": 102.01,
+      "change_pct": 1.15
     },
     "S": {
-      "close": 25.97,
-      "change_pct": 0.31
+      "close": 25.63,
+      "change_pct": -1.31
     },
     "SOUN": {
-      "close": 3.06,
-      "change_pct": 8.13
+      "close": 3.18,
+      "change_pct": 3.92
     },
     "TSLA": {
-      "close": 424.46,
-      "change_pct": 2.59
+      "close": 424.59,
+      "change_pct": 0.03
     },
     "ZS": {
-      "close": 257.89,
-      "change_pct": -0.99
+      "close": 264.94,
+      "change_pct": 2.73
     }
   },
   "fx": {
     "usd_twd": 32.0,
-    "twd_per_jpy": 0.2002,
-    "jpy_per_usd": 159.87
+    "twd_per_jpy": 0.1983,
+    "jpy_per_usd": 161.36
   },
   "portfolio_value": {
     "tw_stocks_twd": 3183452,
@@ -501,20 +501,20 @@
       "total_pnl_pct": 11.44,
       "broker": "國泰證券"
     },
-    "us_stocks_twd": 454514,
-    "us_stocks_usd": 14203.55,
+    "us_stocks_twd": 453354,
+    "us_stocks_usd": 14167.3,
     "us_stocks_live": [
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "shares": 2,
         "avg_cost": 201.5,
-        "close": 262.48,
-        "value_usd": 524.96,
+        "close": 262.47,
+        "value_usd": 524.94,
         "cost_usd": 403.0,
-        "pnl_usd": 121.96,
+        "pnl_usd": 121.94,
         "pnl_pct": 30.26,
-        "change_pct": 1.45
+        "change_pct": -0.0
       },
       {
         "ticker": "CAVA",
@@ -533,12 +533,12 @@
         "name": "Celsius",
         "shares": 13,
         "avg_cost": 29.91,
-        "close": 32.61,
-        "value_usd": 423.93,
+        "close": 30.93,
+        "value_usd": 402.09,
         "cost_usd": 388.83,
-        "pnl_usd": 35.1,
-        "pnl_pct": 9.03,
-        "change_pct": 1.4
+        "pnl_usd": 13.26,
+        "pnl_pct": 3.41,
+        "change_pct": -5.15
       },
       {
         "ticker": "DRAM",
@@ -557,96 +557,96 @@
         "name": "Alphabet",
         "shares": 7.00298,
         "avg_cost": 291.74,
-        "close": 299.98,
-        "value_usd": 2100.75,
+        "close": 291.63,
+        "value_usd": 2042.28,
         "cost_usd": 2043.07,
-        "pnl_usd": 57.68,
-        "pnl_pct": 2.82,
-        "change_pct": 1.63
+        "pnl_usd": -0.79,
+        "pnl_pct": -0.04,
+        "change_pct": -2.78
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "shares": 6.0081,
         "avg_cost": 377.52,
-        "close": 475.46,
-        "value_usd": 2856.61,
+        "close": 476.54,
+        "value_usd": 2863.1,
         "cost_usd": 2268.18,
-        "pnl_usd": 588.43,
-        "pnl_pct": 25.94,
-        "change_pct": -2.41
+        "pnl_usd": 594.92,
+        "pnl_pct": 26.23,
+        "change_pct": 0.23
       },
       {
         "ticker": "NVDA",
         "name": "Nvidia",
         "shares": 4.00367,
         "avg_cost": 172.52,
-        "close": 156.67,
-        "value_usd": 627.25,
+        "close": 151.72,
+        "value_usd": 607.44,
         "cost_usd": 690.71,
-        "pnl_usd": -63.46,
-        "pnl_pct": -9.19,
-        "change_pct": 2.7
+        "pnl_usd": -83.27,
+        "pnl_pct": -12.06,
+        "change_pct": -3.16
       },
       {
         "ticker": "ONDS",
         "name": "Ondas Holdings",
         "shares": 14,
         "avg_cost": 8.36,
-        "close": 4.31,
-        "value_usd": 60.34,
+        "close": 4.36,
+        "value_usd": 61.04,
         "cost_usd": 117.1,
-        "pnl_usd": -56.76,
-        "pnl_pct": -48.47,
-        "change_pct": 5.64
+        "pnl_usd": -56.06,
+        "pnl_pct": -47.87,
+        "change_pct": 1.16
       },
       {
         "ticker": "RBRK",
         "name": "Rubrik",
         "shares": 9,
         "avg_cost": 47.06,
-        "close": 100.85,
-        "value_usd": 907.65,
+        "close": 102.01,
+        "value_usd": 918.09,
         "cost_usd": 423.5,
-        "pnl_usd": 484.15,
-        "pnl_pct": 114.32,
-        "change_pct": -13.6
+        "pnl_usd": 494.59,
+        "pnl_pct": 116.79,
+        "change_pct": 1.15
       },
       {
         "ticker": "SOUN",
         "name": "SoundHound AI",
         "shares": 20,
         "avg_cost": 6.2,
-        "close": 3.06,
-        "value_usd": 61.2,
+        "close": 3.18,
+        "value_usd": 63.6,
         "cost_usd": 124.08,
-        "pnl_usd": -62.88,
-        "pnl_pct": -50.68,
-        "change_pct": 8.13
+        "pnl_usd": -60.48,
+        "pnl_pct": -48.74,
+        "change_pct": 3.92
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "shares": 12,
         "avg_cost": 361.23,
-        "close": 424.46,
-        "value_usd": 5093.52,
+        "close": 424.59,
+        "value_usd": 5095.08,
         "cost_usd": 4334.77,
-        "pnl_usd": 758.75,
-        "pnl_pct": 17.5,
-        "change_pct": 2.59
+        "pnl_usd": 760.31,
+        "pnl_pct": 17.54,
+        "change_pct": 0.03
       },
       {
         "ticker": "ZS",
         "name": "Zscaler",
         "shares": 6,
         "avg_cost": 141.33,
-        "close": 257.89,
-        "value_usd": 1547.34,
+        "close": 264.94,
+        "value_usd": 1589.64,
         "cost_usd": 848.0,
-        "pnl_usd": 699.34,
-        "pnl_pct": 82.47,
-        "change_pct": -0.99
+        "pnl_usd": 741.64,
+        "pnl_pct": 87.46,
+        "change_pct": 2.73
       },
       {
         "ticker": "BROS",
@@ -710,13 +710,13 @@
       }
     ],
     "us_cost_usd": 13106.64,
-    "us_pnl_usd": 1096.91,
-    "us_pnl_pct": 8.37,
+    "us_pnl_usd": 1060.66,
+    "us_pnl_pct": 8.09,
     "funds_twd": 170085,
     "real_estate_twd": 22000000,
     "loan_twd": 15400000,
-    "net_assets_twd": 10408051,
-    "total_gross_twd": 25808051,
+    "net_assets_twd": 10406891,
+    "total_gross_twd": 25806891,
     "allocation_pct": {
       "tw_stocks": 12.3,
       "us_stocks": 1.8,
@@ -736,24 +736,24 @@
   },
   "institutional_market": {
     "foreign_net_amount": -267118057,
-    "trust_net_amount": 4900788486,
+    "trust_net_amount": 4914085686,
     "dealer_net_amount": -5694560937,
-    "total_institutional_net": -1060890508,
+    "total_institutional_net": -1047593308,
     "foreign_net_positive": false,
     "date": "20261202",
     "foreign_net_shares": -267118057,
-    "trust_net_shares": 4900788486,
+    "trust_net_shares": 4914085686,
     "dealer_net_shares": -5694560937,
     "unit": "TWD"
   },
   "margin_balance": {
-    "margin_balance_amount": 434052438000,
-    "margin_prev_balance": 431064581000,
-    "margin_change_amount": 2987857000,
-    "margin_change_pct": 0.693,
-    "short_balance_units": 190624,
-    "short_prev_units": 188172,
-    "date": "20261201"
+    "margin_balance_amount": 434179602000,
+    "margin_prev_balance": 434052438000,
+    "margin_change_amount": 127164000,
+    "margin_change_pct": 0.029,
+    "short_balance_units": 202320,
+    "short_prev_units": 190624,
+    "date": "20261202"
   },
   "ai_sector": {
     "constituents": {
@@ -782,27 +782,27 @@
         "change_pct": -7.09
       },
       "00891": {
-        "close": 29.14,
-        "change_pct": 1.32
+        "close": null,
+        "change_pct": null
       }
     },
-    "avg_change_pct": -3.096,
+    "avg_change_pct": null,
     "median_change_pct": -2.83,
     "count": 7
   },
   "news": {
     "tw": [],
     "us": [
-      "Wall St ends higher as bruised AI trade steadies - Reuters",
+      "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
+      "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI? - The Motley Fool",
+      "AI Stocks Stall as Wall Street Faces a Jensen Huang Sized Reality Check - Barron's",
+      "Warren Buffett left Wall Street one final investing tip - Yahoo Finance",
+      "Here are the 2027 stock market predictions from all of Wall Street's top banks - Business Insider",
       "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels - The New York Times",
-      "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize - WSJ",
       "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses - CNBC",
-      "Asian stocks mostly rise after a tech-led rebound on Wall Street - Yahoo Finance",
-      "Wall Street’s correction is over—and the ‘next leg of the bull market is beginning,’ top strategist says, urging investors to buy AI-related shares - Fortune",
+      "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’ - Fortune",
       "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - AP News",
-      "5 Stocks to Buy Now, According to Wall Street Experts - Kiplinger",
-      "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally? - The Motley Fool",
-      "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil - Barron's"
+      "5 Stocks to Buy Now, According to Wall Street Experts - Kiplinger"
     ]
   }
 }
