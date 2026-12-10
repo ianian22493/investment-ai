@@ -1,28 +1,26 @@
 {
   "market_regime_score": 0.0,
-  "trend_strength": 0.538,
-  "risk_pressure": 0.508,
-  "volatility_risk": 0.268,
-  "confidence_score": 0.812,
+  "trend_strength": 0.62,
+  "risk_pressure": 0.515,
+  "volatility_risk": 0.304,
+  "confidence_score": 0.8,
   "scanner_momentum": 0.5,
-  "ai_sector_strength": 0.4,
+  "ai_sector_strength": 0.746,
   "foreign_flow_strength": 0.143,
   "breadth_score": 0.294,
   "liquidity_score": 0.497,
   "_sources": {
     "market_regime_score": "regime=區間盤(base=+0.0) risk_level=moderate(delta=+0.00)",
-    "trend_strength": "taiex_chg=+0.23%→base=0.538 market_overview_adj=+0.00",
-    "risk_pressure": "vix=20.7→0.436 tw_verdict_adj=-0.064 da_conf=0.90→0.135",
-    "volatility_risk": "vix=20.7→0.358×0.7 taiex_abs=0.23%→0.058×0.3",
-    "confidence_score": "avg_agent_conf=0.812 error_agents=0 degraded=0 penalty=0.00",
+    "trend_strength": "taiex_chg=+0.72%→base=0.620 market_overview_adj=+0.00",
+    "risk_pressure": "vix=20.7→0.436 tw_verdict_adj=-0.064 da_conf=0.95→0.142",
+    "volatility_risk": "vix=20.7→0.358×0.7 taiex_abs=0.72%→0.180×0.3",
+    "confidence_score": "avg_agent_conf=0.800 error_agents=0 degraded=0 penalty=0.00",
     "scanner_momentum": "no candidates loaded",
-    "ai_sector_strength": "basket data unavailable → fallback news_hits=0",
+    "ai_sector_strength": "basket 7檔 avg=+2.11% → 0.75",
     "foreign_flow_strength": "BFI82U_foreign_net=-357.3億元 → normalized=0.143 (÷500億 clamp±0.5)",
     "breadth_score": "MI_INDEX advance=293(+8漲停) decline=702(+2跌停) advance_ratio=0.294",
     "liquidity_score": "margin_balance=4292億元 變化=+0.03% → score=0.497 (-2%→0.7, +2%→0.3)"
   },
-  "_data_gaps": [
-    "ai_sector_strength"
-  ],
-  "_computed_at": "2026-12-10T08:41:44.723732+08:00"
+  "_data_gaps": [],
+  "_computed_at": "2026-12-10T10:32:39.316964+08:00"
 }
