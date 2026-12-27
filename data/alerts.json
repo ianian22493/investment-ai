@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-24 16:31 +0800",
- "hit_count": 26,
- "new_hit_count": 0,
+ "checked_at": "2026-12-27 16:31 +0800",
+ "hit_count": 27,
+ "new_hit_count": 1,
  "failed": [],
  "upcoming_events": [
   {
@@ -9,7 +9,7 @@
    "date": "2026-12-31",
    "type": "二仁溪案啟動",
    "note": "10億整治案Q4簽約啟動(毛利~20%)·會拉營收壓毛利率(2026-10-03週檢)",
-   "days_away": 7
+   "days_away": 4
   }
  ],
  "results": [
@@ -19,7 +19,7 @@
    "name": "VIX",
    "rule": "above_25",
    "hit": false,
-   "detail": "VIX 15.7",
+   "detail": "VIX 14.8",
    "note": "恐慌日條件一：照恐慌日SOP操作"
   },
   {
@@ -73,7 +73,7 @@
    "name": "SoundHound",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 2.54 vs 觸發價 6.33",
+   "detail": "現價 2.65 vs 觸發價 6.33",
    "note": "持倉停損：跌破成本價＝出場（零成本退出權）"
   },
   {
@@ -82,7 +82,7 @@
    "name": "SoundHound",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 2.54 vs 觸發價 5.9",
+   "detail": "現價 2.65 vs 觸發價 5.9",
    "note": "回補評估區 5.8 接近（另需 LivePerson 合併財報過關，看觀察名單）"
   },
   {
@@ -91,7 +91,7 @@
    "name": "SpaceX",
    "rule": "below_price",
    "hit": false,
-   "detail": "現價 154.91 vs 觸發價 130.0",
+   "detail": "現價 155.15 vs 觸發價 130.0",
    "note": "解禁賣壓觀察區（Q4 解禁後；前提先減 TSLA 至 Musk 桶≤25%）"
   },
   {
@@ -99,8 +99,8 @@
    "symbol": "CAVA",
    "name": "CAVA",
    "rule": "below_price",
-   "hit": false,
-   "detail": "現價 56.00 vs 觸發價 55.0",
+   "hit": true,
+   "detail": "現價 54.37 vs 觸發價 55.0",
    "note": "美股寶藏分散器加碼區：跌破 $55（~$62 已是可接受小起始）。Q2財報看同店/展店/利潤率"
   },
   {
@@ -109,7 +109,7 @@
    "name": "CRH plc",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 87.70 vs 觸發價 90.0",
+   "detail": "現價 88.50 vs 觸發價 90.0",
    "note": "美股誤殺·北美建材骨材寡占雙擊(等確認)：跌破 $90 才起手（8/20季掃紀律：訊號優先序毛利連2季>一季，CRH只有一季margin改善、還可能是Arcosa併購並表灌的會計效果非結構性→需Q3拆organic vs併購確認連兩季上移再起始）。Q2淨利+13%基本面好、跌-28%是guidance維持+Arcosa($85億)暫停回購的失望非惡化;收稅口=骨材運費高→地區定價權;順風IIJA基建+資料中心混凝土;13F Durable+80%/Baillie近乎從零建倉。可替換環泥(退場候選)的建材曝險。死因：Arcosa灌margin歸因錯誤、循環股(住宅軟/升息)、IIJA撥款慢、併整風險。目標$115~120"
   },
   {
@@ -118,7 +118,7 @@
    "name": "CRH plc",
    "rule": "below_price",
    "hit": false,
-   "detail": "現價 87.70 vs 觸發價 85.0",
+   "detail": "現價 88.50 vs 觸發價 85.0",
    "note": "美股誤殺·加碼區：跌破 $85（破區間底更深）。品質收稅口·防禦-循環兼具、比FPS穩比ACN多護城河+聰明錢"
   },
   {
@@ -205,13 +205,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 63.1,
-    "k1000": 48.9,
-    "retail": 6.8,
-    "trend_pp": -0.4,
-    "signal": "neutral",
-    "brief": "大戶63%·千張49%·散戶7%（集中、大戶-0.4pp持平）",
-    "as_of": "20261218"
+    "big": 63.6,
+    "k1000": 48.4,
+    "retail": 7.6,
+    "trend_pp": 1.7,
+    "signal": "accumulate",
+    "brief": "大戶64%·千張48%·散戶8%（集中、大戶+1.7pp↑累積🟢）",
+    "as_of": "20261224"
    }
   },
   {
@@ -238,7 +238,7 @@
    "vol": 23,
    "thin": true,
    "zone_since": "2026-09-03",
-   "days_in_zone": 113,
+   "days_in_zone": 116,
    "priority": 9,
    "tier": null,
    "rev": {
@@ -262,13 +262,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 60.1,
+    "big": 60.0,
     "k1000": 47.1,
-    "retail": 12.6,
-    "trend_pp": 0.3,
+    "retail": 12.5,
+    "trend_pp": -0.1,
     "signal": "neutral",
-    "brief": "大戶60%·千張47%·散戶13%（集中、大戶+0.3pp持平）",
-    "as_of": "20261218"
+    "brief": "大戶60%·千張47%·散戶12%（集中、大戶-0.1pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -286,7 +286,7 @@
    "vol": 131,
    "thin": false,
    "zone_since": "2026-10-16",
-   "days_in_zone": 70,
+   "days_in_zone": 73,
    "priority": 7,
    "tier": null,
    "rev": {
@@ -310,13 +310,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 47.4,
-    "k1000": 28.1,
+    "big": 47.0,
+    "k1000": 28.0,
     "retail": 13.1,
-    "trend_pp": 0.0,
+    "trend_pp": -0.4,
     "signal": "neutral",
-    "brief": "大戶47%·千張28%·散戶13%（中等、大戶+0.0pp持平）",
-    "as_of": "20261218"
+    "brief": "大戶47%·千張28%·散戶13%（中等、大戶-0.4pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -352,7 +352,7 @@
    "vol": 389,
    "thin": false,
    "zone_since": "2026-11-17",
-   "days_in_zone": 38,
+   "days_in_zone": 41,
    "priority": 10,
    "tier": "彩券",
    "rev": {
@@ -376,13 +376,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 37.2,
+    "big": 37.3,
     "k1000": 33.1,
-    "retail": 30.0,
-    "trend_pp": 1.3,
+    "retail": 29.8,
+    "trend_pp": 1.4,
     "signal": "accumulate",
-    "brief": "大戶37%·千張33%·散戶30%（散戶多籌碼鬆、大戶+1.3pp↑累積🟢）",
-    "as_of": "20261218"
+    "brief": "大戶37%·千張33%·散戶30%（散戶多籌碼鬆、大戶+1.4pp↑累積🟢）",
+    "as_of": "20261224"
    }
   },
   {
@@ -397,7 +397,7 @@
    "start": 145,
    "add": 122,
    "status": "還遠",
-   "vol": 1008,
+   "vol": 1007,
    "thin": false,
    "zone_since": null,
    "days_in_zone": 0,
@@ -426,11 +426,11 @@
    "chip": {
     "big": 66.6,
     "k1000": 55.8,
-    "retail": 10.6,
-    "trend_pp": 0.0,
+    "retail": 10.7,
+    "trend_pp": -0.1,
     "signal": "neutral",
-    "brief": "大戶67%·千張56%·散戶11%（集中、大戶+0.0pp持平）",
-    "as_of": "20261218"
+    "brief": "大戶67%·千張56%·散戶11%（集中、大戶-0.1pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -439,7 +439,7 @@
    "name": "Broadcom",
    "rule": "below_price",
    "hit": false,
-   "detail": "現價 399.65 vs 觸發價 357.0",
+   "detail": "現價 398.38 vs 觸發價 357.0",
    "note": "AI-infra品質mega-cap起手區:≤$357(現~357已回檔-26%·fwd PE18.5合理)。博通AI客製ASIC(Google/Meta)+網通+軟體·$1.7兆。三檔AI-infra(CRDO/AAOI/AVGO)唯一品質+可設價。分批DCA≤1-2%。加深AI集中(純資訊)。死因:mega-cap穩健非10倍、ASIC客戶集中、AI capex循環"
   },
   {
@@ -448,7 +448,7 @@
    "name": "Broadcom",
    "rule": "below_price",
    "hit": false,
-   "detail": "現價 399.65 vs 觸發價 320.0",
+   "detail": "現價 398.38 vs 觸發價 320.0",
    "note": "AVGO加碼區:深回檔≤$320"
   },
   {
@@ -457,7 +457,7 @@
    "name": "Nu Holdings",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 13.24 vs 觸發價 15.0",
+   "detail": "現價 13.41 vs 觸發價 15.0",
    "note": "非AI拉美數位銀行起手:≤$15(現15.37回血中·別追20d+11%彈·小回檔進)。Q2淨利$11億+49%/ROE33%頂級/營收+39%/fwd13.4便宜/巴菲特持有。非AI EM分散腿·品質+便宜+回血。EM故部位≤1-2%。死因:巴西總經/信貸循環/EM波動"
   },
   {
@@ -466,7 +466,7 @@
    "name": "Nu Holdings",
    "rule": "below_price",
    "hit": false,
-   "detail": "現價 13.24 vs 觸發價 13.0",
+   "detail": "現價 13.41 vs 觸發價 13.0",
    "note": "NU加碼:深回檔≤$13"
   },
   {
@@ -475,7 +475,7 @@
    "name": "Grab Holdings",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 2.68 vs 觸發價 3.3",
+   "detail": "現價 2.75 vs 觸發價 3.3",
    "note": "東南亞super-app·等20d止穩才進:≤$3.30(現3.42貼52週低·20d-7%還軟)。Q2轉盈$235M/EBITDA+54%/上調財測+$7.5億回購=拐點真;但fwd24.6貴+還在低點軟→止穩才進、小量。死因:貴+東南亞競爭(GoTo/Sea)+EM波動"
   },
   {
@@ -484,7 +484,7 @@
    "name": "Grab Holdings",
    "rule": "below_price",
    "hit": true,
-   "detail": "現價 2.68 vs 觸發價 2.9",
+   "detail": "現價 2.75 vs 觸發價 2.9",
    "note": "GRAB加碼:≤$2.90"
   },
   {
@@ -526,10 +526,10 @@
    "start": 1815,
    "add": 1450,
    "status": "起手區",
-   "vol": 1101,
+   "vol": 1099,
    "thin": false,
    "zone_since": "2026-11-04",
-   "days_in_zone": 51,
+   "days_in_zone": 54,
    "priority": 1,
    "tier": null,
    "rev": {
@@ -553,13 +553,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 72.8,
+    "big": 72.1,
     "k1000": 61.6,
-    "retail": 5.1,
-    "trend_pp": -2.2,
+    "retail": 5.5,
+    "trend_pp": -2.7,
     "signal": "distribute",
-    "brief": "大戶73%·千張62%·散戶5%（籌碼超集中🔒、大戶-2.2pp↓派發🔴）",
-    "as_of": "20261218"
+    "brief": "大戶72%·千張62%·散戶6%（籌碼超集中🔒、大戶-2.7pp↓派發🔴）",
+    "as_of": "20261224"
    }
   },
   {
@@ -577,7 +577,7 @@
    "vol": 116,
    "thin": false,
    "zone_since": "2026-11-01",
-   "days_in_zone": 54,
+   "days_in_zone": 57,
    "priority": 5,
    "tier": null,
    "rev": {
@@ -603,11 +603,11 @@
    "chip": {
     "big": 61.1,
     "k1000": 46.1,
-    "retail": 18.3,
-    "trend_pp": 2.7,
-    "signal": "accumulate",
-    "brief": "大戶61%·千張46%·散戶18%（集中、大戶+2.7pp↑累積🟢）",
-    "as_of": "20261218"
+    "retail": 18.4,
+    "trend_pp": 0.1,
+    "signal": "neutral",
+    "brief": "大戶61%·千張46%·散戶18%（集中、大戶+0.1pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -622,10 +622,10 @@
    "start": 9300,
    "add": 8300,
    "status": "加碼區",
-   "vol": 595,
+   "vol": 594,
    "thin": false,
    "zone_since": "2026-11-04",
-   "days_in_zone": 51,
+   "days_in_zone": 54,
    "priority": 2,
    "tier": null,
    "rev": {
@@ -649,13 +649,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 64.6,
-    "k1000": 54.7,
-    "retail": 5.0,
-    "trend_pp": 0.8,
-    "signal": "neutral",
-    "brief": "大戶65%·千張55%·散戶5%（集中、大戶+0.8pp持平）",
-    "as_of": "20261218"
+    "big": 65.5,
+    "k1000": 55.0,
+    "retail": 5.2,
+    "trend_pp": 1.3,
+    "signal": "accumulate",
+    "brief": "大戶66%·千張55%·散戶5%（集中、大戶+1.3pp↑累積🟢）",
+    "as_of": "20261224"
    }
   },
   {
@@ -670,10 +670,10 @@
    "start": 1780,
    "add": 1550,
    "status": "加碼區",
-   "vol": 3514,
+   "vol": 3512,
    "thin": false,
    "zone_since": "2026-11-01",
-   "days_in_zone": 54,
+   "days_in_zone": 57,
    "priority": 4,
    "tier": null,
    "rev": {
@@ -698,12 +698,12 @@
    },
    "chip": {
     "big": 70.0,
-    "k1000": 53.8,
-    "retail": 3.0,
+    "k1000": 54.6,
+    "retail": 3.1,
     "trend_pp": -0.8,
     "signal": "neutral",
-    "brief": "大戶70%·千張54%·散戶3%（籌碼超集中🔒、大戶-0.8pp持平）",
-    "as_of": "20261218"
+    "brief": "大戶70%·千張55%·散戶3%（籌碼超集中🔒、大戶-0.8pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -718,10 +718,10 @@
    "start": 255,
    "add": 220,
    "status": "加碼區",
-   "vol": 797,
+   "vol": 796,
    "thin": false,
    "zone_since": "2026-11-01",
-   "days_in_zone": 54,
+   "days_in_zone": 57,
    "priority": 6,
    "tier": null,
    "rev": {
@@ -745,13 +745,13 @@
     "as_of": "11511"
    },
    "chip": {
-    "big": 57.0,
+    "big": 57.2,
     "k1000": 52.3,
-    "retail": 13.8,
-    "trend_pp": 0.4,
+    "retail": 13.7,
+    "trend_pp": 0.3,
     "signal": "neutral",
-    "brief": "大戶57%·千張52%·散戶14%（集中、大戶+0.4pp持平）",
-    "as_of": "20261218"
+    "brief": "大戶57%·千張52%·散戶14%（集中、大戶+0.3pp持平）",
+    "as_of": "20261224"
    }
   },
   {
@@ -760,7 +760,7 @@
    "name": "持倉檔時效",
    "rule": "stale_portfolio",
    "hit": true,
-   "detail": "_updated=2026-11-02（52 天前）",
+   "detail": "_updated=2026-11-02（55 天前）",
    "note": "超過 30 天未更新＝規格檢查可能基於幽靈持倉；下單後回報研究員更新"
   },
   {
@@ -787,7 +787,7 @@
    "name": "Musk桶",
    "rule": "factor_over_limit",
    "hit": false,
-   "detail": "合計佔 US 部位 30.1%（上限 40%）",
+   "detail": "合計佔 US 部位 29.9%（上限 40%）",
    "note": "Musk 因子上限 40%（純資訊·2026-08-28使用者調高：又瑄刻意接受AI/Musk高集中·信AI是趨勢·非violation。真集中到誇張才提醒）"
   },
   {
@@ -796,7 +796,7 @@
    "name": "資安因子",
    "rule": "factor_over_limit",
    "hit": false,
-   "detail": "合計佔 US 部位 19.1%（上限 30%）",
+   "detail": "合計佔 US 部位 19.2%（上限 30%）",
    "note": "資安/AI因子上限 30%（純資訊·2026-08-28調高：使用者要AI高集中·非該減碼提醒）"
   },
   {
