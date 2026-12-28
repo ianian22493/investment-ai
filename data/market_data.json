@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-28T16:31:12.297627+08:00",
+  "fetched_at": "2026-12-29T04:39:55.275034+08:00",
   "indices": {
     "taiex": {
-      "close": 37870.34,
-      "prev_close": 38040.02,
-      "change": -169.68,
-      "change_pct": -0.45
+      "close": 38040.02,
+      "prev_close": 37271.13,
+      "change": 768.89,
+      "change_pct": 2.06
     },
     "sp500": {
-      "close": 7430.93,
-      "prev_close": 7378.44,
-      "change": 52.49,
-      "change_pct": 0.71
+      "close": 7419.98,
+      "prev_close": 7430.93,
+      "change": -10.95,
+      "change_pct": -0.15
     },
     "nasdaq": {
-      "close": 25187.15,
-      "prev_close": 25028.96,
-      "change": 158.19,
-      "change_pct": 0.63
+      "close": 25084.26,
+      "prev_close": 25187.15,
+      "change": -102.89,
+      "change_pct": -0.41
     },
     "vix": {
-      "close": 17.13,
+      "close": 15.51,
       "prev_close": 14.82,
-      "change": 2.31,
-      "change_pct": 15.59
+      "change": 0.69,
+      "change_pct": 4.66
     }
   },
   "tw_stocks": {
@@ -124,7 +124,7 @@
         "ma60": 2275.83,
         "above_ma20": false,
         "above_ma60": false,
-        "vol_5d_avg": 22381344.0
+        "vol_5d_avg": 22557344.0
       }
     },
     "2536": {
@@ -250,70 +250,70 @@
   },
   "us_stocks": {
     "AMZN": {
-      "close": 274.21,
-      "change_pct": 0.35
+      "close": 274.27,
+      "change_pct": 0.02
     },
     "CELH": {
-      "close": 34.38,
-      "change_pct": -2.33
+      "close": 33.04,
+      "change_pct": -3.9
     },
     "GOOGL": {
-      "close": 292.91,
-      "change_pct": 1.21
+      "close": 290.84,
+      "change_pct": -0.71
     },
     "MELI": {
-      "close": 1529.8,
-      "change_pct": 0.82
+      "close": 1517.03,
+      "change_pct": -0.84
     },
     "MSFT": {
-      "close": 466.63,
-      "change_pct": 1.4
+      "close": 464.45,
+      "change_pct": -0.47
     },
     "NVDA": {
-      "close": 141.83,
-      "change_pct": 0.72
+      "close": 141.96,
+      "change_pct": 0.1
     },
     "ONDS": {
-      "close": 5.17,
-      "change_pct": 10.0
+      "close": 4.92,
+      "change_pct": -4.86
     },
     "RBRK": {
-      "close": 142.82,
-      "change_pct": 1.11
+      "close": 143.19,
+      "change_pct": 0.26
     },
     "S": {
-      "close": 34.57,
-      "change_pct": 0.73
+      "close": 34.74,
+      "change_pct": 0.49
     },
     "SOUN": {
-      "close": 2.65,
-      "change_pct": 4.33
+      "close": 2.56,
+      "change_pct": -3.58
     },
     "TSLA": {
-      "close": 393.52,
-      "change_pct": -0.13
+      "close": 384.29,
+      "change_pct": -2.35
     },
     "ZS": {
-      "close": 289.42,
-      "change_pct": 0.76
+      "close": 288.91,
+      "change_pct": -0.18
     }
   },
   "fx": {
     "usd_twd": 32.0,
-    "twd_per_jpy": 0.1976,
-    "jpy_per_usd": 161.95
+    "twd_per_jpy": 0.1968,
+    "jpy_per_usd": 162.57
   },
   "portfolio_value": {
-    "tw_stocks_twd": 3042884,
+    "tw_stocks_twd": 3046654,
     "tw_stocks_live": [
       {
         "code": "00675L",
         "name": "富邦臺灣加權正2",
         "shares": 200,
-        "value": 39200,
+        "value": 38520,
         "cost": 51167,
-        "pnl": -11967,
-        "pnl_pct": -23.39,
+        "pnl": -12647,
+        "pnl_pct": -24.72,
         "type": "leveraged_ETF",
         "strategy": "trade",
         "sector": "2X槓桿ETF-加權"
@@ -322,10 +322,10 @@
         "code": "00685L",
         "name": "群益臺灣加權正2",
         "shares": 1000,
-        "value": 7530,
+        "value": 7420,
         "cost": 9363,
-        "pnl": -1833,
-        "pnl_pct": -19.58,
+        "pnl": -1943,
+        "pnl_pct": -20.75,
         "type": "leveraged_ETF",
         "strategy": "trade",
         "sector": "2X槓桿ETF-加權(拆分後)"
@@ -370,10 +370,10 @@
         "code": "2308",
         "name": "台達電",
         "shares": 120,
-        "value": 124200,
+        "value": 125400,
         "cost": 198370,
-        "pnl": -74170,
-        "pnl_pct": -37.39,
+        "pnl": -72970,
+        "pnl_pct": -36.78,
         "_note": "2026-09-14 再加10股@1600(70→80·均價1710.9·DCA下階·AI電源散熱收稅口)；金字塔:1760→1700→1600(此筆)→下階1550·單檔上限4-5%·毛利守32%/AI資料中心占比續升才續接；算進總AI曝險。2026-10-15深挖:三支AI中最穩的核心藍籌(兆元級·多元AI電源+液冷+EV+自動化·日均額203億)。真AI盈餘加速EPS 13→23(25)→~40(26e)→60-70(27e)·毛利28→37%擴張·AI電源全球王有訂價權(12kW漲2x)·800V 2026H2小量→2027放量kicker。大戶80.9%緊鎖近週加碼。PE~41(26)/~26(27)不便宜但藍籌AI合理。-35%離高=修正錯殺非壞掉。判定:續抱+延續DCA(1600/1550)。盯:Q3毛利(花旗警告零組件成本稀釋2-3季·守32%底)/800V進度/AI伺服器佔比續升。別接今天-6%第一天刀。2026-10-15加碼20股(1640/1665各10·80→100·均價1710.9→1699·延續DCA金字塔1600/1550)。2026-11-02加20股(10@1510+10@1335·100→120·均1699→1653·續接殺盤DCA·已接近/低於金字塔下階1550)",
         "type": "stock",
         "strategy": "long",
@@ -432,10 +432,10 @@
         "code": "6442",
         "name": "光聖",
         "shares": 180,
-        "value": 160740,
+        "value": 166320,
         "cost": 311377,
-        "pnl": -150637,
-        "pnl_pct": -48.38,
+        "pnl": -145057,
+        "pnl_pct": -46.59,
         "_note": "2026-10-15深挖:真AI成長(非循環)·與群聯鏡像=『貴但真』。AI資料中心光連接收稅口·光被動>80%·客戶美系CSP·訂單到明年初·管理層見2029。毛利32→60%兩年站穩(真非庫存財)·9月營收創高+97%·大戶54-58%穩+最新週加碼57.85%🟢。PE44trail/~34fwd(26E~45)。CPO/矽光子(NVIDIA鏈+英特磊換股+合聖FAU)=2027免費選擇權。判定:體質沒壞的超跌成長·核心抱+回檔分批加。加碼梯(止穩後):1450-1500/1300/1150。盯:CSP capex風向(罩門)+月營收能見度·PE別追過fwd40·別接今天-5.8%第一天刀。2026-10-15加碼20股(1530/1540各10·130→150·均價1866→1822)=回檔分批加執行(略高於梯首階1450-1500·符合精神)。2026-11-02加30股(10@1200+10@1300+10@1310·150→180·均1822→1730·續接·破1300梯)",
         "type": "stock",
         "strategy": "both",
@@ -445,10 +445,10 @@
         "code": "8299",
         "name": "群聯",
         "shares": 160,
-        "value": 257600,
+        "value": 264000,
         "cost": 342322,
-        "pnl": -84722,
-        "pnl_pct": -24.75,
+        "pnl": -78322,
+        "pnl_pct": -22.88,
         "_note": "2026-10-15深挖:★重分類=循環股(非long複利)·與光聖鏡像=『便宜是假的』。NAND超級循環正中央(月營收YoY+370%/毛利63.8%)但那是庫存時間財·會先於循環回落。forward PE6.5=循環頂幻覺(用頂峰EPS算)·2023谷底EPS僅17.6(頂峰1/16)。大戶派發43%→38.5%🔴。判定:核心可抱賭循環到2027H2+領2027大股利(把頂峰盈餘換現金)·但別加碼攤平(PE低是陷阱不是價值)。賣出訊號(見一個先減):①毛利從60字頭回落(最早裂縫)②月營收YoY動能急殺③NAND報價見頂。盯毛利不是盯NAND價。2026-10-15加碼30股(1810/1840/1850各10·130→160·均價2210→2140)★逆『別攤平』深挖建議的信念加碼(使用者決定·尊重);循環賣訊(毛利回落/月營收動能急殺/NAND見頂)仍為出場紀律",
         "type": "stock",
         "strategy": "long",
@@ -458,10 +458,10 @@
         "code": "2645",
         "name": "長榮航太",
         "shares": 1000,
-        "value": 173000,
+        "value": 165000,
         "cost": 170000,
-        "pnl": 3000,
-        "pnl_pct": 1.76,
+        "pnl": -5000,
+        "pnl_pct": -2.94,
         "type": "stock",
         "strategy": "long",
         "sector": "航太MRO+國防無人機",
@@ -476,9 +476,9 @@
         "strategy": "long",
         "sector": "量測/自動測試設備·AI",
         "_note": "2026-11-02起手10股@1670(頂級錯殺#4·量測/自動測試龍頭Chroma·NVIDIA/AMD/Google SLT系統級測試守門員+AI電源/HVDC+CPO 2027·gm61/ROE58/營益39/淨利41·+206%月營收結構性)。入場梯:止穩後1670-1720試單(此筆)/加1550/深撿1350。★10/31離高-36%、月線2089上方=還在落、此為小口試單、重心留後兩檔。盯:Q4毛利回升(Q3因中國電池mix降至57.5%)+AI capex風向。算進AI曝險。深挖2026-10-31。",
-        "value": 8940,
-        "pnl": -7760,
-        "pnl_pct": -46.47
+        "value": 8870,
+        "pnl": -7830,
+        "pnl_pct": -46.89
       },
       {
         "code": "7750",
@@ -489,32 +489,32 @@
         "strategy": "long",
         "sector": "CNC控制器+機器人·工具機(非純AI)",
         "_note": "2026-11-02起手10股@1835(頂級錯殺#1·CNC控制器龍頭佔營收~90%+機器人小腦optionality·2026EPS~78鎖定·gm48/ROE45·大戶75%最緊鎖·+125%月營收)。名單扳機:1750-1850起手(此筆在帶內)/1600加/1450深撿。★全清單唯一曾站月線=相對最強、較抗跌。★定位:工具機/機器人=非純AI、相對你光聖/致茂/台達電是AI集中的平衡腿。風險:2027中國工具機循環+FANUC動向。深挖2026-10-13。",
-        "value": 15900,
-        "pnl": -2450,
-        "pnl_pct": -13.35
+        "value": 15350,
+        "pnl": -3000,
+        "pnl_pct": -16.35
       }
     ],
     "tw_summary_live": {
-      "total_value": 3042884,
+      "total_value": 3046654,
       "total_cost": 2856674,
-      "total_pnl": 186210,
-      "total_pnl_pct": 6.52,
+      "total_pnl": 189980,
+      "total_pnl_pct": 6.65,
       "broker": "國泰證券"
     },
-    "us_stocks_twd": 457201,
-    "us_stocks_usd": 14287.52,
+    "us_stocks_twd": 452076,
+    "us_stocks_usd": 14127.36,
     "us_stocks_live": [
       {
         "ticker": "AMZN",
         "name": "Amazon",
         "shares": 2,
         "avg_cost": 201.5,
-        "close": 274.21,
-        "value_usd": 548.42,
+        "close": 274.27,
+        "value_usd": 548.54,
         "cost_usd": 403.0,
-        "pnl_usd": 145.42,
-        "pnl_pct": 36.08,
-        "change_pct": 0.35
+        "pnl_usd": 145.54,
+        "pnl_pct": 36.11,
+        "change_pct": 0.02
       },
       {
         "ticker": "CAVA",
@@ -533,12 +533,12 @@
         "name": "Celsius",
         "shares": 13,
         "avg_cost": 29.91,
-        "close": 34.38,
-        "value_usd": 446.94,
+        "close": 33.04,
+        "value_usd": 429.52,
         "cost_usd": 388.83,
-        "pnl_usd": 58.11,
-        "pnl_pct": 14.94,
-        "change_pct": -2.33
+        "pnl_usd": 40.69,
+        "pnl_pct": 10.46,
+        "change_pct": -3.9
       },
       {
         "ticker": "DRAM",
@@ -557,96 +557,96 @@
         "name": "Alphabet",
         "shares": 7.00298,
         "avg_cost": 291.74,
-        "close": 292.91,
-        "value_usd": 2051.24,
+        "close": 290.84,
+        "value_usd": 2036.75,
         "cost_usd": 2043.07,
-        "pnl_usd": 8.17,
-        "pnl_pct": 0.4,
-        "change_pct": 1.21
+        "pnl_usd": -6.32,
+        "pnl_pct": -0.31,
+        "change_pct": -0.71
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "shares": 6.0081,
         "avg_cost": 377.52,
-        "close": 466.63,
-        "value_usd": 2803.56,
+        "close": 464.45,
+        "value_usd": 2790.46,
         "cost_usd": 2268.18,
-        "pnl_usd": 535.38,
-        "pnl_pct": 23.6,
-        "change_pct": 1.4
+        "pnl_usd": 522.28,
+        "pnl_pct": 23.03,
+        "change_pct": -0.47
       },
       {
         "ticker": "NVDA",
         "name": "Nvidia",
         "shares": 4.00367,
         "avg_cost": 172.52,
-        "close": 141.83,
-        "value_usd": 567.84,
+        "close": 141.96,
+        "value_usd": 568.36,
         "cost_usd": 690.71,
-        "pnl_usd": -122.87,
-        "pnl_pct": -17.79,
-        "change_pct": 0.72
+        "pnl_usd": -122.35,
+        "pnl_pct": -17.71,
+        "change_pct": 0.1
       },
       {
         "ticker": "ONDS",
         "name": "Ondas Holdings",
         "shares": 14,
         "avg_cost": 8.36,
-        "close": 5.17,
-        "value_usd": 72.38,
+        "close": 4.92,
+        "value_usd": 68.88,
         "cost_usd": 117.1,
-        "pnl_usd": -44.72,
-        "pnl_pct": -38.19,
-        "change_pct": 10.0
+        "pnl_usd": -48.22,
+        "pnl_pct": -41.18,
+        "change_pct": -4.86
       },
       {
         "ticker": "RBRK",
         "name": "Rubrik",
         "shares": 9,
         "avg_cost": 47.06,
-        "close": 142.82,
-        "value_usd": 1285.38,
+        "close": 143.19,
+        "value_usd": 1288.71,
         "cost_usd": 423.5,
-        "pnl_usd": 861.88,
-        "pnl_pct": 203.51,
-        "change_pct": 1.11
+        "pnl_usd": 865.21,
+        "pnl_pct": 204.3,
+        "change_pct": 0.26
       },
       {
         "ticker": "SOUN",
         "name": "SoundHound AI",
         "shares": 20,
         "avg_cost": 6.2,
-        "close": 2.65,
-        "value_usd": 53.0,
+        "close": 2.56,
+        "value_usd": 51.2,
         "cost_usd": 124.08,
-        "pnl_usd": -71.08,
-        "pnl_pct": -57.29,
-        "change_pct": 4.33
+        "pnl_usd": -72.88,
+        "pnl_pct": -58.74,
+        "change_pct": -3.58
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "shares": 12,
         "avg_cost": 361.23,
-        "close": 393.52,
-        "value_usd": 4722.24,
+        "close": 384.29,
+        "value_usd": 4611.48,
         "cost_usd": 4334.77,
-        "pnl_usd": 387.47,
-        "pnl_pct": 8.94,
-        "change_pct": -0.13
+        "pnl_usd": 276.71,
+        "pnl_pct": 6.38,
+        "change_pct": -2.35
       },
       {
         "ticker": "ZS",
         "name": "Zscaler",
         "shares": 6,
         "avg_cost": 141.33,
-        "close": 289.42,
-        "value_usd": 1736.52,
+        "close": 288.91,
+        "value_usd": 1733.46,
         "cost_usd": 848.0,
-        "pnl_usd": 888.52,
-        "pnl_pct": 104.78,
-        "change_pct": 0.76
+        "pnl_usd": 885.46,
+        "pnl_pct": 104.42,
+        "change_pct": -0.18
       },
       {
         "ticker": "BROS",
@@ -710,13 +710,13 @@
       }
     ],
     "us_cost_usd": 13106.64,
-    "us_pnl_usd": 1180.88,
-    "us_pnl_pct": 9.01,
+    "us_pnl_usd": 1020.72,
+    "us_pnl_pct": 7.79,
     "funds_twd": 170085,
     "real_estate_twd": 22000000,
     "loan_twd": 15400000,
-    "net_assets_twd": 10270170,
-    "total_gross_twd": 25670170,
+    "net_assets_twd": 10268815,
+    "total_gross_twd": 25668815,
     "allocation_pct": {
       "tw_stocks": 11.9,
       "us_stocks": 1.8,
@@ -735,87 +735,87 @@
     "total_stocks": 1072
   },
   "institutional_market": {
-    "foreign_net_amount": 1466151188,
-    "trust_net_amount": 1792506727,
+    "foreign_net_amount": 1706151188,
+    "trust_net_amount": 2344137854,
     "dealer_net_amount": -627581659,
-    "total_institutional_net": 2631076256,
+    "total_institutional_net": 3422707383,
     "foreign_net_positive": true,
     "date": "20261228",
-    "foreign_net_shares": 1466151188,
-    "trust_net_shares": 1792506727,
+    "foreign_net_shares": 1706151188,
+    "trust_net_shares": 2344137854,
     "dealer_net_shares": -627581659,
     "unit": "TWD"
   },
   "margin_balance": {
-    "margin_balance_amount": 420395390000,
-    "margin_prev_balance": 420230102000,
-    "margin_change_amount": 165288000,
-    "margin_change_pct": 0.039,
-    "short_balance_units": 240891,
-    "short_prev_units": 225216,
-    "date": "20261224"
+    "margin_balance_amount": 417733738000,
+    "margin_prev_balance": 420395390000,
+    "margin_change_amount": -2661652000,
+    "margin_change_pct": -0.633,
+    "short_balance_units": 218324,
+    "short_prev_units": 240891,
+    "date": "20261228"
   },
   "ai_sector": {
     "constituents": {
       "2330": {
-        "close": 2120.0,
-        "change_pct": 0.0
+        "close": null,
+        "change_pct": null
       },
       "2454": {
-        "close": 3475.0,
-        "change_pct": -1.14
+        "close": null,
+        "change_pct": null
       },
       "3017": {
-        "close": 2435.0,
-        "change_pct": 4.73
+        "close": null,
+        "change_pct": null
       },
       "3653": {
-        "close": 5120.0,
-        "change_pct": 3.96
+        "close": null,
+        "change_pct": null
       },
       "6669": {
-        "close": 1585.0,
-        "change_pct": -5.37
+        "close": null,
+        "change_pct": null
       },
       "3661": {
-        "close": 3810.0,
-        "change_pct": -7.64
+        "close": null,
+        "change_pct": null
       },
       "00891": {
         "close": 26.77,
         "change_pct": -0.67
       }
     },
-    "avg_change_pct": -0.876,
-    "median_change_pct": -0.67,
+    "avg_change_pct": null,
+    "median_change_pct": null,
     "count": 7
   },
   "news": {
     "tw": [
-      "【股市急凍1】台股還有誰在玩？散戶消失211萬人寫今年新低 4個人中就少3人 - Yahoo股市",
-      "1月台股期指跌307點 - 聯合新聞網",
-      "台股漲不動好煎熬！股市菜鳥拋「1解方」 網急搖頭：最慘下場曝光 - 自由財經",
+      "快訊／川普出手古巴震撼市場！台指期夜盤紅翻黑 盤中狂瀉493點 - Yahoo股市",
+      "晶片法案衝擊、台股一度重挫超過800點 國安基金進場點火跌幅收斂 - UDN",
+      "【街口投信】股市及債市、台股週報 - 鉅亨網",
+      "2317 鴻海 - 台股持續恐慌，但最壞過去了- 股市爆料同學會 - CMoney",
       "持股大砍剩1成5！股市獅公示警：台股1月恐殺到32500點「南電跌到這價位我一定買」！國巨台達電操作曝光 - 今周刊",
-      "台股封關周首日、量縮創1個月最低！投顧董座：有錢寧願遊山玩水也不想亂買 - Yahoo股市",
+      "台股漲不動好煎熬！股市菜鳥拋「1解方」 網急搖頭：最慘下場曝光 - 自由財經",
       "【股市急凍2】211萬散戶去哪了？分析師揭3殘酷真相：不是畢業就是套牢 - Yahoo股市",
       "【Hot台股】大盤急跌830點後驚天V轉！網喊「國安拉到翻紅就下班了嗎？」 分析師：收紅機率高 - Yahoo股市",
-      "年末交易周開局不利！台股開盤下殺近百點 台達電、聯發科逆勢翻紅 - Yahoo股市",
-      "台股一度大跌逾800點 市場到底在怕什麼？ 專家揭「三大變數」 - Yahoo股市",
-      "資安股踩煞車？中華資安一度挫8%...兩檔強勢股也閃綠燈 分析師示警：先走一趟 - Yahoo股市",
-      "2317 鴻海 - 台股持續恐慌，但最壞過去了- 股市爆料同學會 - CMoney",
-      "台股年末\"萬點級震盪\" 物價、投資股票偏悲觀 - Yahoo股市"
+      "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描 - Yahoo股市",
+      "台股封關周首日、量縮創1個月最低！投顧董座：有錢寧願遊山玩水也不想亂買 - Yahoo股市",
+      "【股市急凍1】台股還有誰在玩？散戶消失211萬人寫今年新低 4個人中就少3人 - Yahoo股市",
+      "TWA00 加權指數- 台股收長下影線！ - 股市爆料同學會 - CMoney"
     ],
     "us": [
+      "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters",
       "Wall Street’s value stocks beat growth by widest margin in decades - Financial Times",
-      "Is Wall Street too bullish for 2027? - Yahoo Finance",
+      "Oracles of Wall Street: The top market calls of 2026, and what to watch for in 2027 - Business Insider",
+      "Wall Street Hates Berkshire Hathaway. Is the Warren Buffett Premium Completely Gone? - Yahoo Finance",
       "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - The Motley Fool",
+      "Wall Street Expects About 479,600 Tesla Deliveries. Here's What It Would Take for a Record Year - 24/7 Wall St.",
+      "Wall Street in red after U.S. strikes Cuba (COMP:IND) - Seeking Alpha",
       "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes",
-      "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch",
-      "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
-      "Why Wall Street Is Divided on Its 2027 S&P 500 Forecast - TipRanks",
-      "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
-      "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - Yahoo Finance",
-      "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Yahoo Finance"
+      "Wall Street futures fall on Cuba strikes, China chip bill - USA Today",
+      "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened - The Guardian"
     ]
   }
 }
