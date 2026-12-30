@@ -1,28 +1,26 @@
 {
   "market_regime_score": 0.0,
-  "trend_strength": 0.425,
-  "risk_pressure": 0.241,
-  "volatility_risk": 0.163,
-  "confidence_score": 0.787,
+  "trend_strength": 0.63,
+  "risk_pressure": 0.268,
+  "volatility_risk": 0.194,
+  "confidence_score": 0.812,
   "scanner_momentum": 0.5,
-  "ai_sector_strength": 0.4,
-  "foreign_flow_strength": 0.724,
-  "breadth_score": 0.833,
+  "ai_sector_strength": 0.617,
+  "foreign_flow_strength": 0.336,
+  "breadth_score": 0.542,
   "liquidity_score": 0.481,
   "_sources": {
     "market_regime_score": "regime=區間盤(base=+0.0) risk_level=moderate(delta=+0.00)",
-    "trend_strength": "taiex_chg=-0.45%→base=0.425 market_overview_adj=+0.00",
-    "risk_pressure": "vix=15.6→0.178 tw_verdict_adj=-0.064 da_conf=0.85→0.128",
-    "volatility_risk": "vix=15.6→0.185×0.7 taiex_abs=0.45%→0.113×0.3",
-    "confidence_score": "avg_agent_conf=0.787 error_agents=0 degraded=0 penalty=0.00",
+    "trend_strength": "taiex_chg=+0.78%→base=0.630 market_overview_adj=+0.00",
+    "risk_pressure": "vix=15.8→0.189 tw_verdict_adj=-0.064 da_conf=0.95→0.142",
+    "volatility_risk": "vix=15.8→0.193×0.7 taiex_abs=0.78%→0.195×0.3",
+    "confidence_score": "avg_agent_conf=0.812 error_agents=0 degraded=0 penalty=0.00",
     "scanner_momentum": "no candidates loaded",
-    "ai_sector_strength": "basket data unavailable → fallback news_hits=0",
-    "foreign_flow_strength": "BFI82U_foreign_net=+224.4億元 → normalized=0.724 (÷500億 clamp±0.5)",
-    "breadth_score": "MI_INDEX advance=832(+40漲停) decline=167(+0跌停) advance_ratio=0.833",
+    "ai_sector_strength": "basket 7檔 avg=+1.00% → 0.62",
+    "foreign_flow_strength": "BFI82U_foreign_net=-164.4億元 → normalized=0.336 (÷500億 clamp±0.5)",
+    "breadth_score": "MI_INDEX advance=521(+16漲停) decline=441(+1跌停) advance_ratio=0.542",
     "liquidity_score": "margin_balance=4185億元 變化=+0.19% → score=0.481 (-2%→0.7, +2%→0.3)"
   },
-  "_data_gaps": [
-    "ai_sector_strength"
-  ],
-  "_computed_at": "2026-12-30T08:33:41.633894+08:00"
+  "_data_gaps": [],
+  "_computed_at": "2026-12-30T16:37:13.229101+08:00"
 }
