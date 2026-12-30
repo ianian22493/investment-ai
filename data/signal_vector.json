@@ -1,9 +1,9 @@
 {
   "market_regime_score": 0.0,
-  "trend_strength": 0.898,
-  "risk_pressure": 0.286,
-  "volatility_risk": 0.33,
-  "confidence_score": 0.812,
+  "trend_strength": 0.978,
+  "risk_pressure": 0.331,
+  "volatility_risk": 0.344,
+  "confidence_score": 0.825,
   "scanner_momentum": 0.5,
   "ai_sector_strength": 0.4,
   "foreign_flow_strength": 0.336,
@@ -11,10 +11,10 @@
   "liquidity_score": 0.458,
   "_sources": {
     "market_regime_score": "regime=區間盤(base=+0.0) risk_level=moderate(delta=+0.00)",
-    "trend_strength": "taiex_chg=+2.39%→base=0.898 market_overview_adj=+0.00",
-    "risk_pressure": "vix=16.4→0.222 tw_verdict_adj=-0.064 da_conf=0.85→0.128",
-    "volatility_risk": "vix=16.4→0.215×0.7 taiex_abs=2.39%→0.598×0.3",
-    "confidence_score": "avg_agent_conf=0.812 error_agents=0 degraded=0 penalty=0.00",
+    "trend_strength": "taiex_chg=+2.39%→base=0.898 market_overview_adj=+0.08",
+    "risk_pressure": "vix=17.1→0.253 tw_verdict_adj=-0.064 da_conf=0.95→0.142",
+    "volatility_risk": "vix=17.1→0.235×0.7 taiex_abs=2.39%→0.598×0.3",
+    "confidence_score": "avg_agent_conf=0.825 error_agents=0 degraded=0 penalty=0.00",
     "scanner_momentum": "no candidates loaded",
     "ai_sector_strength": "basket data unavailable → fallback news_hits=0",
     "foreign_flow_strength": "BFI82U_foreign_net=-164.4億元 → normalized=0.336 (÷500億 clamp±0.5)",
@@ -24,5 +24,5 @@
   "_data_gaps": [
     "ai_sector_strength"
   ],
-  "_computed_at": "2026-12-31T01:34:46.531292+08:00"
+  "_computed_at": "2026-12-31T04:47:21.459529+08:00"
 }
